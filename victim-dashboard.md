@@ -1,12 +1,12 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-16T05:58:00.122721+00:00
+**Last updated:** 2026-12-16T17:00:48.943636+00:00
 
 ## Overview
 
-- **Total unique victims:** 2454
-- **Total recorded claims:** 2454
-- **Groups represented:** 105
+- **Total unique victims:** 2497
+- **Total recorded claims:** 2497
+- **Groups represented:** 106
 
 ## Victims by Ransomware Group
 
@@ -14,23 +14,23 @@
 | ---: | --- | ---: |
 | 1 | n0n | 507 |
 | 2 | the gentlemen | 210 |
-| 3 | qilin | 155 |
-| 4 | inc ransom | 99 |
-| 5 | vortex | 63 |
-| 6 | brain cipher | 62 |
-| 7 | leakeddata | 52 |
-| 8 | pixelleaks | 52 |
-| 9 | rhysida | 51 |
-| 10 | akira | 50 |
-| 11 | bavacai | 48 |
-| 12 | 2027 dataleaks | 44 |
+| 3 | qilin | 156 |
+| 4 | inc ransom | 100 |
+| 5 | vortex | 64 |
+| 6 | 2027 dataleaks | 63 |
+| 7 | brain cipher | 62 |
+| 8 | rhysida | 53 |
+| 9 | leakeddata | 52 |
+| 10 | pixelleaks | 52 |
+| 11 | akira | 50 |
+| 12 | bavacai | 48 |
 | 13 | booba team | 43 |
 | 14 | soul | 36 |
 | 15 | play | 35 |
 | 16 | m3rx | 34 |
 | 17 | alduin | 34 |
-| 18 | safepay | 30 |
-| 19 | aurora | 29 |
+| 18 | aurora | 32 |
+| 19 | safepay | 30 |
 | 20 | pear | 28 |
 | 21 | inception | 28 |
 | 22 | aoqin leaks | 27 |
@@ -40,12 +40,12 @@
 | 26 | everest | 25 |
 | 27 | interlock | 23 |
 | 28 | hyflock | 23 |
-| 29 | whitearmor | 21 |
-| 30 | climax | 21 |
-| 31 | emperador | 20 |
-| 32 | vexy | 18 |
-| 33 | scarlettgroup | 18 |
-| 34 | genesis | 16 |
+| 29 | genesis | 22 |
+| 30 | whitearmor | 21 |
+| 31 | climax | 21 |
+| 32 | emperador | 20 |
+| 33 | vexy | 18 |
+| 34 | scarlettgroup | 18 |
 | 35 | dark project | 16 |
 | 36 | curious worm | 16 |
 | 37 | space bears | 16 |
@@ -54,45 +54,45 @@
 | 40 | ransomhouse | 13 |
 | 41 | byod | 13 |
 | 42 | shard | 13 |
-| 43 | majinahanashi | 12 |
-| 44 | ven0m | 12 |
-| 45 | gorgona | 12 |
-| 46 | anubis | 11 |
-| 47 | krybit | 11 |
-| 48 | obsoft | 11 |
-| 49 | netrunner | 11 |
-| 50 | lamashtu | 11 |
-| 51 | redwire | 11 |
-| 52 | wallstreet | 10 |
-| 53 | everstake | 10 |
-| 54 | audit team | 10 |
-| 55 | nightspire | 10 |
-| 56 | gargona | 10 |
-| 57 | payoutsking | 9 |
-| 58 | deadlock | 9 |
-| 59 | eclipse | 9 |
-| 60 | takahashi | 9 |
-| 61 | kotik | 9 |
-| 62 | global secret group | 8 |
-| 63 | black x | 8 |
-| 64 | bravox | 8 |
-| 65 | endzone | 8 |
-| 66 | silentvault | 8 |
-| 67 | h4x0r laab | 8 |
-| 68 | tempest | 8 |
-| 69 | direwolf | 6 |
-| 70 | falcon | 6 |
-| 71 | panzer | 6 |
-| 72 | barracuda | 6 |
-| 73 | osiris2026 | 6 |
-| 74 | shiba | 5 |
-| 75 | handsome boy hacking club | 5 |
-| 76 | the cabal | 5 |
-| 77 | azur group | 5 |
-| 78 | doommageddon | 4 |
-| 79 | cloak | 4 |
-| 80 | spirals | 4 |
-| 81 | sanguis | 4 |
+| 43 | gorgona | 13 |
+| 44 | majinahanashi | 12 |
+| 45 | ven0m | 12 |
+| 46 | everstake | 11 |
+| 47 | anubis | 11 |
+| 48 | krybit | 11 |
+| 49 | obsoft | 11 |
+| 50 | netrunner | 11 |
+| 51 | lamashtu | 11 |
+| 52 | redwire | 11 |
+| 53 | sanguis | 11 |
+| 54 | wallstreet | 10 |
+| 55 | audit team | 10 |
+| 56 | nightspire | 10 |
+| 57 | gargona | 10 |
+| 58 | payoutsking | 9 |
+| 59 | deadlock | 9 |
+| 60 | eclipse | 9 |
+| 61 | takahashi | 9 |
+| 62 | kotik | 9 |
+| 63 | global secret group | 8 |
+| 64 | black x | 8 |
+| 65 | bravox | 8 |
+| 66 | endzone | 8 |
+| 67 | silentvault | 8 |
+| 68 | h4x0r laab | 8 |
+| 69 | tempest | 8 |
+| 70 | direwolf | 6 |
+| 71 | falcon | 6 |
+| 72 | panzer | 6 |
+| 73 | barracuda | 6 |
+| 74 | osiris2026 | 6 |
+| 75 | shiba | 5 |
+| 76 | handsome boy hacking club | 5 |
+| 77 | the cabal | 5 |
+| 78 | azur group | 5 |
+| 79 | doommageddon | 4 |
+| 80 | cloak | 4 |
+| 81 | spirals | 4 |
 | 82 | leaknet | 3 |
 | 83 | chaos | 3 |
 | 84 | insomnia | 3 |
@@ -117,24 +117,25 @@
 | 103 | black nevas | 1 |
 | 104 | onslaught | 1 |
 | 105 | sub-rosa | 1 |
+| 106 | run some wares | 1 |
 
 ## Victims by Status
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 2454 |
+| claimed | 2497 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 2454 |
+| Unknown | 2497 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 2454 |
+| Unknown | 2497 |
 
 ---
 

@@ -1,28 +1,28 @@
 {
-  "last_updated": "2026-12-16T05:58:00.122721+00:00",
-  "total_unique_victims": 2454,
-  "total_recorded_claims": 2454,
-  "total_groups": 105,
+  "last_updated": "2026-12-16T17:00:48.943636+00:00",
+  "total_unique_victims": 2497,
+  "total_recorded_claims": 2497,
+  "total_groups": 106,
   "victims_by_group": {
     "n0n": 507,
     "the gentlemen": 210,
-    "qilin": 155,
-    "inc ransom": 99,
-    "vortex": 63,
+    "qilin": 156,
+    "inc ransom": 100,
+    "vortex": 64,
+    "2027 dataleaks": 63,
     "brain cipher": 62,
+    "rhysida": 53,
     "leakeddata": 52,
     "pixelleaks": 52,
-    "rhysida": 51,
     "akira": 50,
     "bavacai": 48,
-    "2027 dataleaks": 44,
     "booba team": 43,
     "soul": 36,
     "play": 35,
     "m3rx": 34,
     "alduin": 34,
+    "aurora": 32,
     "safepay": 30,
-    "aurora": 29,
     "pear": 28,
     "inception": 28,
     "aoqin leaks": 27,
@@ -32,12 +32,12 @@
     "everest": 25,
     "interlock": 23,
     "hyflock": 23,
+    "genesis": 22,
     "whitearmor": 21,
     "climax": 21,
     "emperador": 20,
     "vexy": 18,
     "scarlettgroup": 18,
-    "genesis": 16,
     "dark project": 16,
     "curious worm": 16,
     "space bears": 16,
@@ -46,17 +46,18 @@
     "ransomhouse": 13,
     "byod": 13,
     "shard": 13,
+    "gorgona": 13,
     "majinahanashi": 12,
     "ven0m": 12,
-    "gorgona": 12,
+    "everstake": 11,
     "anubis": 11,
     "krybit": 11,
     "obsoft": 11,
     "netrunner": 11,
     "lamashtu": 11,
     "redwire": 11,
+    "sanguis": 11,
     "wallstreet": 10,
-    "everstake": 10,
     "audit team": 10,
     "nightspire": 10,
     "gargona": 10,
@@ -84,7 +85,6 @@
     "doommageddon": 4,
     "cloak": 4,
     "spirals": 4,
-    "sanguis": 4,
     "leaknet": 3,
     "chaos": 3,
     "insomnia": 3,
@@ -108,15 +108,16 @@
     "ailock": 1,
     "black nevas": 1,
     "onslaught": 1,
-    "sub-rosa": 1
+    "sub-rosa": 1,
+    "run some wares": 1
   },
   "victims_by_status": {
-    "claimed": 2454
+    "claimed": 2497
   },
   "victims_by_country": {
-    "Unknown": 2454
+    "Unknown": 2497
   },
   "victims_by_sector": {
-    "Unknown": 2454
+    "Unknown": 2497
   }
 }
