@@ -1,37 +1,37 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-16T17:00:48.943636+00:00
+**Last updated:** 2026-12-16T23:26:36.711093+00:00
 
 ## Overview
 
-- **Total unique victims:** 2497
-- **Total recorded claims:** 2497
-- **Groups represented:** 106
+- **Total unique victims:** 2602
+- **Total recorded claims:** 2602
+- **Groups represented:** 107
 
 ## Victims by Ransomware Group
 
 | Rank | Ransomware Group | Victims |
 | ---: | --- | ---: |
-| 1 | n0n | 507 |
+| 1 | n0n | 531 |
 | 2 | the gentlemen | 210 |
-| 3 | qilin | 156 |
-| 4 | inc ransom | 100 |
-| 5 | vortex | 64 |
-| 6 | 2027 dataleaks | 63 |
+| 3 | qilin | 157 |
+| 4 | 2027 dataleaks | 113 |
+| 5 | inc ransom | 101 |
+| 6 | vortex | 64 |
 | 7 | brain cipher | 62 |
-| 8 | rhysida | 53 |
+| 8 | rhysida | 54 |
 | 9 | leakeddata | 52 |
 | 10 | pixelleaks | 52 |
 | 11 | akira | 50 |
 | 12 | bavacai | 48 |
 | 13 | booba team | 43 |
-| 14 | soul | 36 |
-| 15 | play | 35 |
+| 14 | play | 36 |
+| 15 | soul | 36 |
 | 16 | m3rx | 34 |
 | 17 | alduin | 34 |
 | 18 | aurora | 32 |
 | 19 | safepay | 30 |
-| 20 | pear | 28 |
+| 20 | pear | 29 |
 | 21 | inception | 28 |
 | 22 | aoqin leaks | 27 |
 | 23 | orova | 26 |
@@ -40,102 +40,103 @@
 | 26 | everest | 25 |
 | 27 | interlock | 23 |
 | 28 | hyflock | 23 |
-| 29 | genesis | 22 |
-| 30 | whitearmor | 21 |
+| 29 | whitearmor | 22 |
+| 30 | genesis | 22 |
 | 31 | climax | 21 |
 | 32 | emperador | 20 |
-| 33 | vexy | 18 |
-| 34 | scarlettgroup | 18 |
-| 35 | dark project | 16 |
-| 36 | curious worm | 16 |
-| 37 | space bears | 16 |
-| 38 | iah647 | 15 |
-| 39 | payload | 14 |
-| 40 | ransomhouse | 13 |
-| 41 | byod | 13 |
-| 42 | shard | 13 |
-| 43 | gorgona | 13 |
-| 44 | majinahanashi | 12 |
-| 45 | ven0m | 12 |
-| 46 | everstake | 11 |
-| 47 | anubis | 11 |
-| 48 | krybit | 11 |
-| 49 | obsoft | 11 |
-| 50 | netrunner | 11 |
-| 51 | lamashtu | 11 |
-| 52 | redwire | 11 |
-| 53 | sanguis | 11 |
-| 54 | wallstreet | 10 |
-| 55 | audit team | 10 |
-| 56 | nightspire | 10 |
-| 57 | gargona | 10 |
-| 58 | payoutsking | 9 |
-| 59 | deadlock | 9 |
-| 60 | eclipse | 9 |
-| 61 | takahashi | 9 |
-| 62 | kotik | 9 |
-| 63 | global secret group | 8 |
-| 64 | black x | 8 |
-| 65 | bravox | 8 |
-| 66 | endzone | 8 |
-| 67 | silentvault | 8 |
-| 68 | h4x0r laab | 8 |
-| 69 | tempest | 8 |
-| 70 | direwolf | 6 |
-| 71 | falcon | 6 |
-| 72 | panzer | 6 |
-| 73 | barracuda | 6 |
-| 74 | osiris2026 | 6 |
-| 75 | shiba | 5 |
-| 76 | handsome boy hacking club | 5 |
-| 77 | the cabal | 5 |
-| 78 | azur group | 5 |
-| 79 | doommageddon | 4 |
-| 80 | cloak | 4 |
-| 81 | spirals | 4 |
-| 82 | leaknet | 3 |
-| 83 | chaos | 3 |
-| 84 | insomnia | 3 |
-| 85 | puppeteer | 3 |
-| 86 | syntax | 3 |
-| 87 | redact | 2 |
-| 88 | beast | 2 |
-| 89 | morpheus | 2 |
-| 90 | blackout | 2 |
-| 91 | termite | 2 |
-| 92 | black eris | 2 |
-| 93 | dragonforce | 1 |
-| 94 | destello | 1 |
-| 95 | daixin | 1 |
-| 96 | crypto24 | 1 |
-| 97 | fulcrumsec | 1 |
-| 98 | secp0 | 1 |
-| 99 | eraleign (apt73) | 1 |
-| 100 | clop | 1 |
-| 101 | securotrop | 1 |
-| 102 | ailock | 1 |
-| 103 | black nevas | 1 |
-| 104 | onslaught | 1 |
-| 105 | sub-rosa | 1 |
-| 106 | run some wares | 1 |
+| 33 | memory hole | 20 |
+| 34 | vexy | 18 |
+| 35 | scarlettgroup | 18 |
+| 36 | dark project | 16 |
+| 37 | curious worm | 16 |
+| 38 | space bears | 16 |
+| 39 | iah647 | 15 |
+| 40 | payload | 14 |
+| 41 | ransomhouse | 13 |
+| 42 | byod | 13 |
+| 43 | shard | 13 |
+| 44 | gorgona | 13 |
+| 45 | majinahanashi | 12 |
+| 46 | anubis | 12 |
+| 47 | ven0m | 12 |
+| 48 | everstake | 11 |
+| 49 | krybit | 11 |
+| 50 | obsoft | 11 |
+| 51 | netrunner | 11 |
+| 52 | lamashtu | 11 |
+| 53 | redwire | 11 |
+| 54 | sanguis | 11 |
+| 55 | tempest | 11 |
+| 56 | payoutsking | 10 |
+| 57 | wallstreet | 10 |
+| 58 | audit team | 10 |
+| 59 | nightspire | 10 |
+| 60 | gargona | 10 |
+| 61 | deadlock | 9 |
+| 62 | eclipse | 9 |
+| 63 | takahashi | 9 |
+| 64 | kotik | 9 |
+| 65 | global secret group | 8 |
+| 66 | black x | 8 |
+| 67 | bravox | 8 |
+| 68 | endzone | 8 |
+| 69 | silentvault | 8 |
+| 70 | h4x0r laab | 8 |
+| 71 | direwolf | 6 |
+| 72 | falcon | 6 |
+| 73 | panzer | 6 |
+| 74 | barracuda | 6 |
+| 75 | osiris2026 | 6 |
+| 76 | shiba | 5 |
+| 77 | handsome boy hacking club | 5 |
+| 78 | the cabal | 5 |
+| 79 | azur group | 5 |
+| 80 | doommageddon | 4 |
+| 81 | cloak | 4 |
+| 82 | spirals | 4 |
+| 83 | leaknet | 3 |
+| 84 | chaos | 3 |
+| 85 | insomnia | 3 |
+| 86 | puppeteer | 3 |
+| 87 | syntax | 3 |
+| 88 | redact | 2 |
+| 89 | beast | 2 |
+| 90 | morpheus | 2 |
+| 91 | blackout | 2 |
+| 92 | termite | 2 |
+| 93 | black eris | 2 |
+| 94 | dragonforce | 1 |
+| 95 | destello | 1 |
+| 96 | daixin | 1 |
+| 97 | crypto24 | 1 |
+| 98 | fulcrumsec | 1 |
+| 99 | secp0 | 1 |
+| 100 | eraleign (apt73) | 1 |
+| 101 | clop | 1 |
+| 102 | securotrop | 1 |
+| 103 | ailock | 1 |
+| 104 | black nevas | 1 |
+| 105 | onslaught | 1 |
+| 106 | sub-rosa | 1 |
+| 107 | run some wares | 1 |
 
 ## Victims by Status
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 2497 |
+| claimed | 2602 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 2497 |
+| Unknown | 2602 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 2497 |
+| Unknown | 2602 |
 
 ---
 
