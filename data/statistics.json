@@ -1,12 +1,13 @@
 {
-  "last_updated": "2026-12-17T10:26:03.358985+00:00",
-  "total_unique_victims": 2635,
-  "total_recorded_claims": 2635,
+  "last_updated": "2026-12-17T16:49:49.866764+00:00",
+  "total_unique_victims": 2723,
+  "total_recorded_claims": 2723,
   "total_groups": 107,
   "victims_by_group": {
     "n0n": 554,
     "the gentlemen": 210,
-    "qilin": 157,
+    "qilin": 159,
+    "bavacai": 128,
     "2027 dataleaks": 113,
     "inc ransom": 101,
     "vortex": 66,
@@ -15,19 +16,18 @@
     "leakeddata": 53,
     "pixelleaks": 52,
     "akira": 50,
-    "bavacai": 48,
     "booba team": 43,
     "play": 36,
     "soul": 36,
-    "m3rx": 34,
+    "m3rx": 35,
     "alduin": 34,
     "aurora": 32,
+    "pear": 30,
     "safepay": 30,
-    "pear": 29,
     "inception": 28,
+    "metaencryptor": 27,
     "aoqin leaks": 27,
     "orova": 26,
-    "metaencryptor": 26,
     "lockbit5": 25,
     "everest": 25,
     "interlock": 23,
@@ -86,12 +86,13 @@
     "doommageddon": 4,
     "cloak": 4,
     "spirals": 4,
+    "syntax": 4,
     "leaknet": 3,
     "chaos": 3,
     "insomnia": 3,
     "puppeteer": 3,
     "termite": 3,
-    "syntax": 3,
+    "ailock": 3,
     "redact": 2,
     "beast": 2,
     "morpheus": 2,
@@ -106,19 +107,18 @@
     "eraleign (apt73)": 1,
     "clop": 1,
     "securotrop": 1,
-    "ailock": 1,
     "black nevas": 1,
     "onslaught": 1,
     "sub-rosa": 1,
     "run some wares": 1
   },
   "victims_by_status": {
-    "claimed": 2635
+    "claimed": 2723
   },
   "victims_by_country": {
-    "Unknown": 2635
+    "Unknown": 2723
   },
   "victims_by_sector": {
-    "Unknown": 2635
+    "Unknown": 2723
   }
 }

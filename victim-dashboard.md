@@ -1,11 +1,11 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-17T10:26:03.358985+00:00
+**Last updated:** 2026-12-17T16:49:49.866764+00:00
 
 ## Overview
 
-- **Total unique victims:** 2635
-- **Total recorded claims:** 2635
+- **Total unique victims:** 2723
+- **Total recorded claims:** 2723
 - **Groups represented:** 107
 
 ## Victims by Ransomware Group
@@ -14,28 +14,28 @@
 | ---: | --- | ---: |
 | 1 | n0n | 554 |
 | 2 | the gentlemen | 210 |
-| 3 | qilin | 157 |
-| 4 | 2027 dataleaks | 113 |
-| 5 | inc ransom | 101 |
-| 6 | vortex | 66 |
-| 7 | brain cipher | 62 |
-| 8 | rhysida | 55 |
-| 9 | leakeddata | 53 |
-| 10 | pixelleaks | 52 |
-| 11 | akira | 50 |
-| 12 | bavacai | 48 |
+| 3 | qilin | 159 |
+| 4 | bavacai | 128 |
+| 5 | 2027 dataleaks | 113 |
+| 6 | inc ransom | 101 |
+| 7 | vortex | 66 |
+| 8 | brain cipher | 62 |
+| 9 | rhysida | 55 |
+| 10 | leakeddata | 53 |
+| 11 | pixelleaks | 52 |
+| 12 | akira | 50 |
 | 13 | booba team | 43 |
 | 14 | play | 36 |
 | 15 | soul | 36 |
-| 16 | m3rx | 34 |
+| 16 | m3rx | 35 |
 | 17 | alduin | 34 |
 | 18 | aurora | 32 |
-| 19 | safepay | 30 |
-| 20 | pear | 29 |
+| 19 | pear | 30 |
+| 20 | safepay | 30 |
 | 21 | inception | 28 |
-| 22 | aoqin leaks | 27 |
-| 23 | orova | 26 |
-| 24 | metaencryptor | 26 |
+| 22 | metaencryptor | 27 |
+| 23 | aoqin leaks | 27 |
+| 24 | orova | 26 |
 | 25 | lockbit5 | 25 |
 | 26 | everest | 25 |
 | 27 | interlock | 23 |
@@ -94,27 +94,27 @@
 | 80 | doommageddon | 4 |
 | 81 | cloak | 4 |
 | 82 | spirals | 4 |
-| 83 | leaknet | 3 |
-| 84 | chaos | 3 |
-| 85 | insomnia | 3 |
-| 86 | puppeteer | 3 |
-| 87 | termite | 3 |
-| 88 | syntax | 3 |
-| 89 | redact | 2 |
-| 90 | beast | 2 |
-| 91 | morpheus | 2 |
-| 92 | blackout | 2 |
-| 93 | black eris | 2 |
-| 94 | dragonforce | 1 |
-| 95 | destello | 1 |
-| 96 | daixin | 1 |
-| 97 | crypto24 | 1 |
-| 98 | fulcrumsec | 1 |
-| 99 | secp0 | 1 |
-| 100 | eraleign (apt73) | 1 |
-| 101 | clop | 1 |
-| 102 | securotrop | 1 |
-| 103 | ailock | 1 |
+| 83 | syntax | 4 |
+| 84 | leaknet | 3 |
+| 85 | chaos | 3 |
+| 86 | insomnia | 3 |
+| 87 | puppeteer | 3 |
+| 88 | termite | 3 |
+| 89 | ailock | 3 |
+| 90 | redact | 2 |
+| 91 | beast | 2 |
+| 92 | morpheus | 2 |
+| 93 | blackout | 2 |
+| 94 | black eris | 2 |
+| 95 | dragonforce | 1 |
+| 96 | destello | 1 |
+| 97 | daixin | 1 |
+| 98 | crypto24 | 1 |
+| 99 | fulcrumsec | 1 |
+| 100 | secp0 | 1 |
+| 101 | eraleign (apt73) | 1 |
+| 102 | clop | 1 |
+| 103 | securotrop | 1 |
 | 104 | black nevas | 1 |
 | 105 | onslaught | 1 |
 | 106 | sub-rosa | 1 |
@@ -124,19 +124,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 2635 |
+| claimed | 2723 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 2635 |
+| Unknown | 2723 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 2635 |
+| Unknown | 2723 |
 
 ---
 
