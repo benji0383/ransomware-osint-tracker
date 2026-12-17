@@ -1,26 +1,26 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-17T03:27:29.653930+00:00
+**Last updated:** 2026-12-17T10:26:03.358985+00:00
 
 ## Overview
 
-- **Total unique victims:** 2606
-- **Total recorded claims:** 2606
+- **Total unique victims:** 2635
+- **Total recorded claims:** 2635
 - **Groups represented:** 107
 
 ## Victims by Ransomware Group
 
 | Rank | Ransomware Group | Victims |
 | ---: | --- | ---: |
-| 1 | n0n | 531 |
+| 1 | n0n | 554 |
 | 2 | the gentlemen | 210 |
 | 3 | qilin | 157 |
 | 4 | 2027 dataleaks | 113 |
 | 5 | inc ransom | 101 |
 | 6 | vortex | 66 |
 | 7 | brain cipher | 62 |
-| 8 | rhysida | 54 |
-| 9 | leakeddata | 52 |
+| 8 | rhysida | 55 |
+| 9 | leakeddata | 53 |
 | 10 | pixelleaks | 52 |
 | 11 | akira | 50 |
 | 12 | bavacai | 48 |
@@ -52,34 +52,34 @@
 | 38 | space bears | 16 |
 | 39 | iah647 | 15 |
 | 40 | payload | 14 |
-| 41 | ransomhouse | 13 |
-| 42 | byod | 13 |
-| 43 | shard | 13 |
-| 44 | gorgona | 13 |
+| 41 | gorgona | 14 |
+| 42 | ransomhouse | 13 |
+| 43 | byod | 13 |
+| 44 | shard | 13 |
 | 45 | majinahanashi | 12 |
 | 46 | anubis | 12 |
 | 47 | ven0m | 12 |
-| 48 | everstake | 11 |
-| 49 | krybit | 11 |
-| 50 | obsoft | 11 |
-| 51 | netrunner | 11 |
-| 52 | lamashtu | 11 |
-| 53 | redwire | 11 |
-| 54 | sanguis | 11 |
+| 48 | sanguis | 12 |
+| 49 | everstake | 11 |
+| 50 | krybit | 11 |
+| 51 | obsoft | 11 |
+| 52 | netrunner | 11 |
+| 53 | lamashtu | 11 |
+| 54 | redwire | 11 |
 | 55 | tempest | 11 |
 | 56 | payoutsking | 10 |
 | 57 | wallstreet | 10 |
 | 58 | audit team | 10 |
 | 59 | nightspire | 10 |
-| 60 | gargona | 10 |
-| 61 | deadlock | 9 |
-| 62 | eclipse | 9 |
-| 63 | takahashi | 9 |
-| 64 | kotik | 9 |
-| 65 | global secret group | 8 |
-| 66 | black x | 8 |
-| 67 | bravox | 8 |
-| 68 | endzone | 8 |
+| 60 | endzone | 10 |
+| 61 | gargona | 10 |
+| 62 | deadlock | 9 |
+| 63 | eclipse | 9 |
+| 64 | takahashi | 9 |
+| 65 | kotik | 9 |
+| 66 | global secret group | 8 |
+| 67 | black x | 8 |
+| 68 | bravox | 8 |
 | 69 | silentvault | 8 |
 | 70 | h4x0r laab | 8 |
 | 71 | direwolf | 6 |
@@ -124,19 +124,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 2606 |
+| claimed | 2635 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 2606 |
+| Unknown | 2635 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 2606 |
+| Unknown | 2635 |
 
 ---
 
