@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T23:26:36.698174+00:00",
+  "last_updated": "2026-12-17T03:27:29.635147+00:00",
   "victims": [
     {
       "id": "8d6f4cfe791d015a",
@@ -54745,6 +54745,110 @@
       "source_title": "",
       "notes": "",
       "added_at": "2026-12-16T23:26:36.697904+00:00"
+    },
+    {
+      "id": "9d53bcb50bbb23e2",
+      "group": "termite",
+      "victim": "https://bottomleyfarms.com/",
+      "normalized_name": "httpsbottomleyfarmscom",
+      "date": "2026-12-17T02:15:31.130383Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-17T03:27:29.634778+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-17T03:27:29.634778+00:00"
+    },
+    {
+      "id": "8ef0f0bac6cb8afc",
+      "group": "genesis",
+      "victim": "InterCity Agency",
+      "normalized_name": "intercity agency",
+      "date": "2026-12-17T03:14:25.178933Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-17T03:27:29.634819+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-17T03:27:29.634819+00:00"
+    },
+    {
+      "id": "e71441a5f46a25be",
+      "group": "vortex",
+      "victim": "Grifols",
+      "normalized_name": "grifols",
+      "date": "2026-12-17T03:14:49.267315Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-17T03:27:29.634855+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-17T03:27:29.634855+00:00"
+    },
+    {
+      "id": "9b5e50184f73845e",
+      "group": "vortex",
+      "victim": "Catalyst MedTech",
+      "normalized_name": "catalyst medtech",
+      "date": "2026-12-17T03:14:50.360909Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-17T03:27:29.634889+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-17T03:27:29.634889+00:00"
     }
   ]
 }
