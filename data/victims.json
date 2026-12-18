@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T17:44:10.175991+00:00",
+  "last_updated": "2026-12-18T21:19:53.195872+00:00",
   "victims": [
     {
       "id": "8d6f4cfe791d015a",
@@ -60933,6 +60933,162 @@
       "source_title": "",
       "notes": "",
       "added_at": "2026-12-18T17:44:10.175741+00:00"
+    },
+    {
+      "id": "ab34d63e299488ca",
+      "group": "shiba",
+      "victim": "City And County Of Honolulu",
+      "normalized_name": "city and county of honolulu",
+      "date": "2026-12-18T18:19:26.137605Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-18T21:19:53.195363+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-18T21:19:53.195363+00:00"
+    },
+    {
+      "id": "f8f2eb28cfa9bef2",
+      "group": "ransomhouse",
+      "victim": "[DISCLOSED]OSWALD Elektromotoren GmbH",
+      "normalized_name": "disclosedoswald elektromotoren gmbh",
+      "date": "2026-12-18T19:18:49.243044Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-18T21:19:53.195405+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-18T21:19:53.195405+00:00"
+    },
+    {
+      "id": "aa28b2345b3d7d67",
+      "group": "ransomhouse",
+      "victim": "[DISCLOSED]Shanghai Pharmaceuticals (SPH)",
+      "normalized_name": "disclosedshanghai pharmaceuticals sph",
+      "date": "2026-12-18T19:18:50.389156Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-18T21:19:53.195451+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-18T21:19:53.195451+00:00"
+    },
+    {
+      "id": "d9bcba649b551499",
+      "group": "alduin",
+      "victim": "Carlsberg Polska - 222K",
+      "normalized_name": "carlsberg polska 222k",
+      "date": "2026-12-18T20:17:55.134395Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-18T21:19:53.195494+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-18T21:19:53.195494+00:00"
+    },
+    {
+      "id": "ffce561a61d1dd91",
+      "group": "rhysida",
+      "victim": "Levitt-Safety",
+      "normalized_name": "levittsafety",
+      "date": "2026-12-18T21:19:25.382742Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-18T21:19:53.195534+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-18T21:19:53.195534+00:00"
+    },
+    {
+      "id": "af9dd0123ca4734d",
+      "group": "rhysida",
+      "victim": "AidKit",
+      "normalized_name": "aidkit",
+      "date": "2026-12-18T21:19:26.421227Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-18T21:19:53.195574+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-18T21:19:53.195574+00:00"
     }
   ]
 }
