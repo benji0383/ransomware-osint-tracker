@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T00:24:41.129468+00:00",
+  "last_updated": "2026-12-18T05:46:11.444910+00:00",
   "victims": [
     {
       "id": "8d6f4cfe791d015a",
@@ -58515,6 +58515,292 @@
       "source_title": "",
       "notes": "",
       "added_at": "2026-12-18T00:24:41.129228+00:00"
+    },
+    {
+      "id": "a14580de05a95f8b",
+      "group": "nightspire",
+      "victim": "Tectone Global İthalat İhracat ve Pazarlama A.Ş.",
+      "normalized_name": "tectone global ithalat ihracat ve pazarlama aş",
+      "date": "2026-12-18T01:07:08.852117Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-18T05:46:11.444222+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-18T05:46:11.444222+00:00"
+    },
+    {
+      "id": "52b081802778f0f0",
+      "group": "bavacai",
+      "victim": "Iti",
+      "normalized_name": "iti",
+      "date": "2026-12-18T02:12:08.428483Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-18T05:46:11.444269+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-18T05:46:11.444269+00:00"
+    },
+    {
+      "id": "443c97bae91b5874",
+      "group": "bavacai",
+      "victim": "Hom Master Equipamentos De Seguranca Ltda",
+      "normalized_name": "hom master equipamentos de seguranca ltda",
+      "date": "2026-12-18T02:12:09.481783Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-18T05:46:11.444309+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-18T05:46:11.444309+00:00"
+    },
+    {
+      "id": "fe2b1b39d52e4525",
+      "group": "nightspire",
+      "victim": "Heller, maas, Moro & Magill Co., LPA",
+      "normalized_name": "heller maas moro magill co lpa",
+      "date": "2026-12-18T02:12:34.987430Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-18T05:46:11.444366+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-18T05:46:11.444366+00:00"
+    },
+    {
+      "id": "36f1caee0f8c797b",
+      "group": "nightspire",
+      "victim": "MGRM Pinnacle, Inc",
+      "normalized_name": "mgrm pinnacle",
+      "date": "2026-12-18T02:12:36.065076Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-18T05:46:11.444412+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-18T05:46:11.444412+00:00"
+    },
+    {
+      "id": "8d012cf6b2229599",
+      "group": "nightspire",
+      "victim": "EMG3 LLC",
+      "normalized_name": "emg3",
+      "date": "2026-12-18T02:12:37.124613Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-18T05:46:11.444456+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-18T05:46:11.444456+00:00"
+    },
+    {
+      "id": "ddf071fcb3c51a88",
+      "group": "nightspire",
+      "victim": "I&M Machine & Fabrication Corp",
+      "normalized_name": "im machine fabrication",
+      "date": "2026-12-18T02:12:38.095433Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-18T05:46:11.444497+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-18T05:46:11.444497+00:00"
+    },
+    {
+      "id": "30579597c9dc2fea",
+      "group": "nightspire",
+      "victim": "Runergy USA Inc.",
+      "normalized_name": "runergy usa",
+      "date": "2026-12-18T02:12:39.075591Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-18T05:46:11.444540+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-18T05:46:11.444540+00:00"
+    },
+    {
+      "id": "afbb3b68274f1901",
+      "group": "hyflock",
+      "victim": "AECID = Spanish Agency for International Development Cooperation (AECID) El Salvador Offic",
+      "normalized_name": "aecid spanish agency for international development cooperation aecid el salvador offic",
+      "date": "2026-12-18T03:08:19.566595Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-18T05:46:11.444588+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-18T05:46:11.444588+00:00"
+    },
+    {
+      "id": "7456c3c495a5423d",
+      "group": "bavacai",
+      "victim": "bajagac",
+      "normalized_name": "bajagac",
+      "date": "2026-12-18T04:11:46.554657Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-18T05:46:11.444635+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-18T05:46:11.444635+00:00"
+    },
+    {
+      "id": "8d55028d2a3d890b",
+      "group": "soul",
+      "victim": "Pepsi-Cola Products Philippines, Inc. (PCPPI)",
+      "normalized_name": "pepsicola products philippines inc pcppi",
+      "date": "2026-12-18T04:12:16.579979Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-18T05:46:11.444675+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-18T05:46:11.444675+00:00"
     }
   ]
 }

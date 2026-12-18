@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-18T00:24:41.140079+00:00",
-  "total_unique_victims": 2747,
-  "total_recorded_claims": 2747,
+  "last_updated": "2026-12-18T05:46:11.458262+00:00",
+  "total_unique_victims": 2758,
+  "total_recorded_claims": 2758,
   "total_groups": 108,
   "victims_by_group": {
     "n0n": 555,
     "the gentlemen": 210,
     "qilin": 161,
-    "bavacai": 133,
+    "bavacai": 136,
     "2027 dataleaks": 113,
     "inc ransom": 101,
     "vortex": 66,
@@ -18,7 +18,7 @@
     "akira": 50,
     "booba team": 44,
     "play": 40,
-    "soul": 36,
+    "soul": 37,
     "m3rx": 35,
     "alduin": 34,
     "aurora": 32,
@@ -31,14 +31,15 @@
     "orova": 26,
     "everest": 25,
     "emperador": 24,
+    "hyflock": 24,
     "interlock": 23,
     "genesis": 23,
-    "hyflock": 23,
     "whitearmor": 22,
     "climax": 21,
     "memory hole": 20,
     "vexy": 18,
     "scarlettgroup": 18,
+    "nightspire": 16,
     "dark project": 16,
     "curious worm": 16,
     "space bears": 16,
@@ -62,7 +63,6 @@
     "payoutsking": 10,
     "wallstreet": 10,
     "audit team": 10,
-    "nightspire": 10,
     "endzone": 10,
     "gargona": 10,
     "deadlock": 9,
@@ -114,12 +114,12 @@
     "takeover": 1
   },
   "victims_by_status": {
-    "claimed": 2747
+    "claimed": 2758
   },
   "victims_by_country": {
-    "Unknown": 2747
+    "Unknown": 2758
   },
   "victims_by_sector": {
-    "Unknown": 2747
+    "Unknown": 2758
   }
 }
