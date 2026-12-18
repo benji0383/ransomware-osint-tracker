@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-17T20:59:12.130055+00:00",
-  "total_unique_victims": 2731,
-  "total_recorded_claims": 2731,
-  "total_groups": 107,
+  "last_updated": "2026-12-18T00:24:41.140079+00:00",
+  "total_unique_victims": 2747,
+  "total_recorded_claims": 2747,
+  "total_groups": 108,
   "victims_by_group": {
     "n0n": 555,
     "the gentlemen": 210,
-    "qilin": 159,
-    "bavacai": 129,
+    "qilin": 161,
+    "bavacai": 133,
     "2027 dataleaks": 113,
     "inc ransom": 101,
     "vortex": 66,
@@ -17,7 +17,7 @@
     "pixelleaks": 52,
     "akira": 50,
     "booba team": 44,
-    "play": 36,
+    "play": 40,
     "soul": 36,
     "m3rx": 35,
     "alduin": 34,
@@ -30,12 +30,12 @@
     "metaencryptor": 27,
     "orova": 26,
     "everest": 25,
+    "emperador": 24,
     "interlock": 23,
     "genesis": 23,
     "hyflock": 23,
     "whitearmor": 22,
     "climax": 21,
-    "emperador": 20,
     "memory hole": 20,
     "vexy": 18,
     "scarlettgroup": 18,
@@ -50,12 +50,12 @@
     "shard": 13,
     "majinahanashi": 12,
     "anubis": 12,
+    "netrunner": 12,
     "ven0m": 12,
     "sanguis": 12,
     "everstake": 11,
     "krybit": 11,
     "obsoft": 11,
-    "netrunner": 11,
     "lamashtu": 11,
     "redwire": 11,
     "tempest": 11,
@@ -110,15 +110,16 @@
     "black nevas": 1,
     "onslaught": 1,
     "sub-rosa": 1,
-    "run some wares": 1
+    "run some wares": 1,
+    "takeover": 1
   },
   "victims_by_status": {
-    "claimed": 2731
+    "claimed": 2747
   },
   "victims_by_country": {
-    "Unknown": 2731
+    "Unknown": 2747
   },
   "victims_by_sector": {
-    "Unknown": 2731
+    "Unknown": 2747
   }
 }
