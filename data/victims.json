@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T11:51:49.083647+00:00",
+  "last_updated": "2026-12-19T16:41:46.963595+00:00",
   "victims": [
     {
       "id": "8d6f4cfe791d015a",
@@ -63465,6 +63465,266 @@
       "source_title": "",
       "notes": "",
       "added_at": "2026-12-19T11:51:49.083456+00:00"
+    },
+    {
+      "id": "a5d5e8fafe99531d",
+      "group": "falcon",
+      "victim": "Transocean Ltd",
+      "normalized_name": "transocean",
+      "date": "2026-12-19T12:18:13.596323Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-19T16:41:46.962979+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-19T16:41:46.962979+00:00"
+    },
+    {
+      "id": "0b61630cda2bbb88",
+      "group": "metaencryptor",
+      "victim": "Beetmann",
+      "normalized_name": "beetmann",
+      "date": "2026-12-19T13:19:06.812906Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-19T16:41:46.963016+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-19T16:41:46.963016+00:00"
+    },
+    {
+      "id": "4f99e9a2eaeccb23",
+      "group": "metaencryptor",
+      "victim": "MSU Billings Foundation",
+      "normalized_name": "msu billings foundation",
+      "date": "2026-12-19T13:19:07.913936Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-19T16:41:46.963054+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-19T16:41:46.963054+00:00"
+    },
+    {
+      "id": "e6e0e2d7f29ad8c9",
+      "group": "metaencryptor",
+      "victim": "Savills PLC",
+      "normalized_name": "savills",
+      "date": "2026-12-19T13:19:08.902091Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-19T16:41:46.963092+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-19T16:41:46.963092+00:00"
+    },
+    {
+      "id": "99aad91346e52b8f",
+      "group": "metaencryptor",
+      "victim": "SolidCAM",
+      "normalized_name": "solidcam",
+      "date": "2026-12-19T13:19:09.980569Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-19T16:41:46.963129+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-19T16:41:46.963129+00:00"
+    },
+    {
+      "id": "ff9cb6366acad490",
+      "group": "metaencryptor",
+      "victim": "Welgen One of Kentucky,  LLC",
+      "normalized_name": "welgen one of kentucky",
+      "date": "2026-12-19T13:19:10.935959Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-19T16:41:46.963176+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-19T16:41:46.963176+00:00"
+    },
+    {
+      "id": "78d95e604e1f1138",
+      "group": "barracuda",
+      "victim": "Industrial Louvers, Inc.",
+      "normalized_name": "industrial louvers",
+      "date": "2026-12-19T14:18:52.883432Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-19T16:41:46.963222+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-19T16:41:46.963222+00:00"
+    },
+    {
+      "id": "8ac4966b0c961fd9",
+      "group": "qilin",
+      "victim": "ExteNet Systems",
+      "normalized_name": "extenet systems",
+      "date": "2026-12-19T16:20:28.214101Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-19T16:41:46.963263+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-19T16:41:46.963263+00:00"
+    },
+    {
+      "id": "1d2a6cd0d76da242",
+      "group": "ransomhouse",
+      "victim": "[DISCLOSED]Southwest Recovery Services",
+      "normalized_name": "disclosedsouthwest recovery services",
+      "date": "2026-12-19T16:20:29.745754Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-19T16:41:46.963302+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-19T16:41:46.963302+00:00"
+    },
+    {
+      "id": "1fc62959ed56f47a",
+      "group": "ven0m",
+      "victim": "Cens",
+      "normalized_name": "cens",
+      "date": "2026-12-19T16:20:33.499870Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-19T16:41:46.963340+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-19T16:41:46.963340+00:00"
     }
   ]
 }

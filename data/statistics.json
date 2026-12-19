@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-19T11:51:49.095590+00:00",
-  "total_unique_victims": 2937,
-  "total_recorded_claims": 2937,
+  "last_updated": "2026-12-19T16:41:46.978266+00:00",
+  "total_unique_victims": 2947,
+  "total_recorded_claims": 2947,
   "total_groups": 108,
   "victims_by_group": {
     "n0n": 555,
     "bavacai": 292,
     "the gentlemen": 210,
-    "qilin": 161,
+    "qilin": 162,
     "2027 dataleaks": 113,
     "inc ransom": 103,
     "vortex": 68,
@@ -22,12 +22,12 @@
     "m3rx": 35,
     "alduin": 35,
     "aurora": 32,
+    "metaencryptor": 32,
     "pear": 30,
     "safepay": 30,
     "lockbit5": 28,
     "aoqin leaks": 28,
     "inception": 28,
-    "metaencryptor": 27,
     "orova": 26,
     "everest": 25,
     "emperador": 24,
@@ -39,21 +39,21 @@
     "memory hole": 20,
     "vexy": 18,
     "scarlettgroup": 18,
+    "ransomhouse": 16,
     "nightspire": 16,
     "dark project": 16,
     "curious worm": 16,
     "space bears": 16,
-    "ransomhouse": 15,
     "iah647": 15,
     "payload": 14,
     "gorgona": 14,
     "byod": 13,
+    "ven0m": 13,
     "shard": 13,
     "majinahanashi": 12,
     "anubis": 12,
     "netrunner": 12,
     "redwire": 12,
-    "ven0m": 12,
     "sanguis": 12,
     "tempest": 12,
     "payoutsking": 11,
@@ -70,15 +70,15 @@
     "takahashi": 9,
     "kotik": 9,
     "global secret group": 8,
+    "falcon": 8,
     "black x": 8,
     "bravox": 8,
     "silentvault": 8,
     "h4x0r laab": 8,
-    "falcon": 7,
+    "barracuda": 7,
     "direwolf": 6,
     "shiba": 6,
     "panzer": 6,
-    "barracuda": 6,
     "osiris2026": 6,
     "the cabal": 6,
     "handsome boy hacking club": 5,
@@ -114,12 +114,12 @@
     "takeover": 1
   },
   "victims_by_status": {
-    "claimed": 2937
+    "claimed": 2947
   },
   "victims_by_country": {
-    "Unknown": 2937
+    "Unknown": 2947
   },
   "victims_by_sector": {
-    "Unknown": 2937
+    "Unknown": 2947
   }
 }

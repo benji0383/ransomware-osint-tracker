@@ -1,11 +1,11 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-19T11:51:49.095590+00:00
+**Last updated:** 2026-12-19T16:41:46.978266+00:00
 
 ## Overview
 
-- **Total unique victims:** 2937
-- **Total recorded claims:** 2937
+- **Total unique victims:** 2947
+- **Total recorded claims:** 2947
 - **Groups represented:** 108
 
 ## Victims by Ransomware Group
@@ -15,7 +15,7 @@
 | 1 | n0n | 555 |
 | 2 | bavacai | 292 |
 | 3 | the gentlemen | 210 |
-| 4 | qilin | 161 |
+| 4 | qilin | 162 |
 | 5 | 2027 dataleaks | 113 |
 | 6 | inc ransom | 103 |
 | 7 | vortex | 68 |
@@ -30,12 +30,12 @@
 | 16 | m3rx | 35 |
 | 17 | alduin | 35 |
 | 18 | aurora | 32 |
-| 19 | pear | 30 |
-| 20 | safepay | 30 |
-| 21 | lockbit5 | 28 |
-| 22 | aoqin leaks | 28 |
-| 23 | inception | 28 |
-| 24 | metaencryptor | 27 |
+| 19 | metaencryptor | 32 |
+| 20 | pear | 30 |
+| 21 | safepay | 30 |
+| 22 | lockbit5 | 28 |
+| 23 | aoqin leaks | 28 |
+| 24 | inception | 28 |
 | 25 | orova | 26 |
 | 26 | everest | 25 |
 | 27 | emperador | 24 |
@@ -47,21 +47,21 @@
 | 33 | memory hole | 20 |
 | 34 | vexy | 18 |
 | 35 | scarlettgroup | 18 |
-| 36 | nightspire | 16 |
-| 37 | dark project | 16 |
-| 38 | curious worm | 16 |
-| 39 | space bears | 16 |
-| 40 | ransomhouse | 15 |
+| 36 | ransomhouse | 16 |
+| 37 | nightspire | 16 |
+| 38 | dark project | 16 |
+| 39 | curious worm | 16 |
+| 40 | space bears | 16 |
 | 41 | iah647 | 15 |
 | 42 | payload | 14 |
 | 43 | gorgona | 14 |
 | 44 | byod | 13 |
-| 45 | shard | 13 |
-| 46 | majinahanashi | 12 |
-| 47 | anubis | 12 |
-| 48 | netrunner | 12 |
-| 49 | redwire | 12 |
-| 50 | ven0m | 12 |
+| 45 | ven0m | 13 |
+| 46 | shard | 13 |
+| 47 | majinahanashi | 12 |
+| 48 | anubis | 12 |
+| 49 | netrunner | 12 |
+| 50 | redwire | 12 |
 | 51 | sanguis | 12 |
 | 52 | tempest | 12 |
 | 53 | payoutsking | 11 |
@@ -78,15 +78,15 @@
 | 64 | takahashi | 9 |
 | 65 | kotik | 9 |
 | 66 | global secret group | 8 |
-| 67 | black x | 8 |
-| 68 | bravox | 8 |
-| 69 | silentvault | 8 |
-| 70 | h4x0r laab | 8 |
-| 71 | falcon | 7 |
-| 72 | direwolf | 6 |
-| 73 | shiba | 6 |
-| 74 | panzer | 6 |
-| 75 | barracuda | 6 |
+| 67 | falcon | 8 |
+| 68 | black x | 8 |
+| 69 | bravox | 8 |
+| 70 | silentvault | 8 |
+| 71 | h4x0r laab | 8 |
+| 72 | barracuda | 7 |
+| 73 | direwolf | 6 |
+| 74 | shiba | 6 |
+| 75 | panzer | 6 |
 | 76 | osiris2026 | 6 |
 | 77 | the cabal | 6 |
 | 78 | handsome boy hacking club | 5 |
@@ -125,19 +125,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 2937 |
+| claimed | 2947 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 2937 |
+| Unknown | 2947 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 2937 |
+| Unknown | 2947 |
 
 ---
 
