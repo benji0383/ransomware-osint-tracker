@@ -1,11 +1,11 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-18T21:19:53.209708+00:00
+**Last updated:** 2026-12-19T00:50:13.168392+00:00
 
 ## Overview
 
-- **Total unique victims:** 2846
-- **Total recorded claims:** 2846
+- **Total unique victims:** 2899
+- **Total recorded claims:** 2899
 - **Groups represented:** 108
 
 ## Victims by Ransomware Group
@@ -13,8 +13,8 @@
 | Rank | Ransomware Group | Victims |
 | ---: | --- | ---: |
 | 1 | n0n | 555 |
-| 2 | the gentlemen | 210 |
-| 3 | bavacai | 207 |
+| 2 | bavacai | 258 |
+| 3 | the gentlemen | 210 |
 | 4 | qilin | 161 |
 | 5 | 2027 dataleaks | 113 |
 | 6 | inc ransom | 103 |
@@ -60,16 +60,16 @@
 | 46 | majinahanashi | 12 |
 | 47 | anubis | 12 |
 | 48 | netrunner | 12 |
-| 49 | ven0m | 12 |
-| 50 | sanguis | 12 |
-| 51 | payoutsking | 11 |
-| 52 | wallstreet | 11 |
-| 53 | everstake | 11 |
-| 54 | krybit | 11 |
-| 55 | obsoft | 11 |
-| 56 | lamashtu | 11 |
-| 57 | redwire | 11 |
-| 58 | tempest | 11 |
+| 49 | redwire | 12 |
+| 50 | ven0m | 12 |
+| 51 | sanguis | 12 |
+| 52 | tempest | 12 |
+| 53 | payoutsking | 11 |
+| 54 | wallstreet | 11 |
+| 55 | everstake | 11 |
+| 56 | krybit | 11 |
+| 57 | obsoft | 11 |
+| 58 | lamashtu | 11 |
 | 59 | audit team | 10 |
 | 60 | endzone | 10 |
 | 61 | gargona | 10 |
@@ -125,19 +125,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 2846 |
+| claimed | 2899 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 2846 |
+| Unknown | 2899 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 2846 |
+| Unknown | 2899 |
 
 ---
 

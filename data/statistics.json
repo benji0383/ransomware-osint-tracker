@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-18T21:19:53.209708+00:00",
-  "total_unique_victims": 2846,
-  "total_recorded_claims": 2846,
+  "last_updated": "2026-12-19T00:50:13.168392+00:00",
+  "total_unique_victims": 2899,
+  "total_recorded_claims": 2899,
   "total_groups": 108,
   "victims_by_group": {
     "n0n": 555,
+    "bavacai": 258,
     "the gentlemen": 210,
-    "bavacai": 207,
     "qilin": 161,
     "2027 dataleaks": 113,
     "inc ransom": 103,
@@ -52,16 +52,16 @@
     "majinahanashi": 12,
     "anubis": 12,
     "netrunner": 12,
+    "redwire": 12,
     "ven0m": 12,
     "sanguis": 12,
+    "tempest": 12,
     "payoutsking": 11,
     "wallstreet": 11,
     "everstake": 11,
     "krybit": 11,
     "obsoft": 11,
     "lamashtu": 11,
-    "redwire": 11,
-    "tempest": 11,
     "audit team": 10,
     "endzone": 10,
     "gargona": 10,
@@ -114,12 +114,12 @@
     "takeover": 1
   },
   "victims_by_status": {
-    "claimed": 2846
+    "claimed": 2899
   },
   "victims_by_country": {
-    "Unknown": 2846
+    "Unknown": 2899
   },
   "victims_by_sector": {
-    "Unknown": 2846
+    "Unknown": 2899
   }
 }
