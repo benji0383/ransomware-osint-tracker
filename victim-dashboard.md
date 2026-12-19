@@ -1,11 +1,11 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-19T05:58:02.325124+00:00
+**Last updated:** 2026-12-19T11:51:49.095590+00:00
 
 ## Overview
 
-- **Total unique victims:** 2901
-- **Total recorded claims:** 2901
+- **Total unique victims:** 2937
+- **Total recorded claims:** 2937
 - **Groups represented:** 108
 
 ## Victims by Ransomware Group
@@ -13,7 +13,7 @@
 | Rank | Ransomware Group | Victims |
 | ---: | --- | ---: |
 | 1 | n0n | 555 |
-| 2 | bavacai | 258 |
+| 2 | bavacai | 292 |
 | 3 | the gentlemen | 210 |
 | 4 | qilin | 161 |
 | 5 | 2027 dataleaks | 113 |
@@ -82,9 +82,9 @@
 | 68 | bravox | 8 |
 | 69 | silentvault | 8 |
 | 70 | h4x0r laab | 8 |
-| 71 | direwolf | 6 |
-| 72 | shiba | 6 |
-| 73 | falcon | 6 |
+| 71 | falcon | 7 |
+| 72 | direwolf | 6 |
+| 73 | shiba | 6 |
 | 74 | panzer | 6 |
 | 75 | barracuda | 6 |
 | 76 | osiris2026 | 6 |
@@ -106,16 +106,16 @@
 | 92 | beast | 2 |
 | 93 | blackout | 2 |
 | 94 | black eris | 2 |
-| 95 | dragonforce | 1 |
-| 96 | destello | 1 |
-| 97 | daixin | 1 |
-| 98 | crypto24 | 1 |
-| 99 | fulcrumsec | 1 |
-| 100 | secp0 | 1 |
-| 101 | eraleign (apt73) | 1 |
-| 102 | clop | 1 |
-| 103 | securotrop | 1 |
-| 104 | black nevas | 1 |
+| 95 | black nevas | 2 |
+| 96 | dragonforce | 1 |
+| 97 | destello | 1 |
+| 98 | daixin | 1 |
+| 99 | crypto24 | 1 |
+| 100 | fulcrumsec | 1 |
+| 101 | secp0 | 1 |
+| 102 | eraleign (apt73) | 1 |
+| 103 | clop | 1 |
+| 104 | securotrop | 1 |
 | 105 | onslaught | 1 |
 | 106 | sub-rosa | 1 |
 | 107 | run some wares | 1 |
@@ -125,19 +125,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 2901 |
+| claimed | 2937 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 2901 |
+| Unknown | 2937 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 2901 |
+| Unknown | 2937 |
 
 ---
 

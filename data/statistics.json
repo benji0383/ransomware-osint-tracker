@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-12-19T05:58:02.325124+00:00",
-  "total_unique_victims": 2901,
-  "total_recorded_claims": 2901,
+  "last_updated": "2026-12-19T11:51:49.095590+00:00",
+  "total_unique_victims": 2937,
+  "total_recorded_claims": 2937,
   "total_groups": 108,
   "victims_by_group": {
     "n0n": 555,
-    "bavacai": 258,
+    "bavacai": 292,
     "the gentlemen": 210,
     "qilin": 161,
     "2027 dataleaks": 113,
@@ -74,9 +74,9 @@
     "bravox": 8,
     "silentvault": 8,
     "h4x0r laab": 8,
+    "falcon": 7,
     "direwolf": 6,
     "shiba": 6,
-    "falcon": 6,
     "panzer": 6,
     "barracuda": 6,
     "osiris2026": 6,
@@ -98,6 +98,7 @@
     "beast": 2,
     "blackout": 2,
     "black eris": 2,
+    "black nevas": 2,
     "dragonforce": 1,
     "destello": 1,
     "daixin": 1,
@@ -107,19 +108,18 @@
     "eraleign (apt73)": 1,
     "clop": 1,
     "securotrop": 1,
-    "black nevas": 1,
     "onslaught": 1,
     "sub-rosa": 1,
     "run some wares": 1,
     "takeover": 1
   },
   "victims_by_status": {
-    "claimed": 2901
+    "claimed": 2937
   },
   "victims_by_country": {
-    "Unknown": 2901
+    "Unknown": 2937
   },
   "victims_by_sector": {
-    "Unknown": 2901
+    "Unknown": 2937
   }
 }
