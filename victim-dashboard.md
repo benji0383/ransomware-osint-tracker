@@ -1,12 +1,12 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-22T10:51:43.251854+00:00
+**Last updated:** 2026-12-22T17:52:28.414891+00:00
 
 ## Overview
 
-- **Total unique victims:** 3068
-- **Total recorded claims:** 3068
-- **Groups represented:** 109
+- **Total unique victims:** 3137
+- **Total recorded claims:** 3137
+- **Groups represented:** 110
 
 ## Victims by Ransomware Group
 
@@ -14,10 +14,10 @@
 | ---: | --- | ---: |
 | 1 | n0n | 575 |
 | 2 | bavacai | 292 |
-| 3 | the gentlemen | 210 |
+| 3 | the gentlemen | 270 |
 | 4 | qilin | 166 |
 | 5 | 2027 dataleaks | 146 |
-| 6 | inc ransom | 106 |
+| 6 | inc ransom | 108 |
 | 7 | vortex | 68 |
 | 8 | rhysida | 66 |
 | 9 | brain cipher | 62 |
@@ -32,8 +32,8 @@
 | 18 | aurora | 32 |
 | 19 | metaencryptor | 32 |
 | 20 | pear | 31 |
-| 21 | safepay | 30 |
-| 22 | aoqin leaks | 30 |
+| 21 | aoqin leaks | 31 |
+| 22 | safepay | 30 |
 | 23 | lockbit5 | 29 |
 | 24 | inception | 28 |
 | 25 | orova | 26 |
@@ -60,11 +60,11 @@
 | 46 | payoutsking | 13 |
 | 47 | wallstreet | 13 |
 | 48 | byod | 13 |
-| 49 | shard | 13 |
-| 50 | majinahanashi | 12 |
-| 51 | eclipse | 12 |
-| 52 | anubis | 12 |
-| 53 | obsoft | 12 |
+| 49 | obsoft | 13 |
+| 50 | shard | 13 |
+| 51 | majinahanashi | 12 |
+| 52 | eclipse | 12 |
+| 53 | anubis | 12 |
 | 54 | netrunner | 12 |
 | 55 | redwire | 12 |
 | 56 | tempest | 12 |
@@ -95,50 +95,51 @@
 | 81 | syntax | 5 |
 | 82 | doommageddon | 4 |
 | 83 | cloak | 4 |
-| 84 | insomnia | 4 |
-| 85 | leaknet | 3 |
-| 86 | chaos | 3 |
-| 87 | morpheus | 3 |
-| 88 | puppeteer | 3 |
-| 89 | termite | 3 |
-| 90 | ailock | 3 |
-| 91 | redact | 2 |
-| 92 | beast | 2 |
-| 93 | blackout | 2 |
-| 94 | black eris | 2 |
-| 95 | black nevas | 2 |
-| 96 | run some wares | 2 |
-| 97 | money message | 2 |
-| 98 | dragonforce | 1 |
-| 99 | destello | 1 |
-| 100 | daixin | 1 |
-| 101 | crypto24 | 1 |
-| 102 | fulcrumsec | 1 |
-| 103 | secp0 | 1 |
-| 104 | eraleign (apt73) | 1 |
-| 105 | clop | 1 |
-| 106 | securotrop | 1 |
-| 107 | onslaught | 1 |
-| 108 | sub-rosa | 1 |
-| 109 | takeover | 1 |
+| 84 | morpheus | 4 |
+| 85 | insomnia | 4 |
+| 86 | kn0tt | 4 |
+| 87 | leaknet | 3 |
+| 88 | chaos | 3 |
+| 89 | puppeteer | 3 |
+| 90 | termite | 3 |
+| 91 | ailock | 3 |
+| 92 | redact | 2 |
+| 93 | beast | 2 |
+| 94 | blackout | 2 |
+| 95 | black eris | 2 |
+| 96 | black nevas | 2 |
+| 97 | run some wares | 2 |
+| 98 | money message | 2 |
+| 99 | dragonforce | 1 |
+| 100 | destello | 1 |
+| 101 | daixin | 1 |
+| 102 | crypto24 | 1 |
+| 103 | fulcrumsec | 1 |
+| 104 | secp0 | 1 |
+| 105 | eraleign (apt73) | 1 |
+| 106 | clop | 1 |
+| 107 | securotrop | 1 |
+| 108 | onslaught | 1 |
+| 109 | sub-rosa | 1 |
+| 110 | takeover | 1 |
 
 ## Victims by Status
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 3068 |
+| claimed | 3137 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 3068 |
+| Unknown | 3137 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 3068 |
+| Unknown | 3137 |
 
 ---
 
