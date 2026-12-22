@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T03:43:36.280323+00:00",
+  "last_updated": "2026-12-22T10:51:43.242080+00:00",
   "victims": [
     {
       "id": "8d6f4cfe791d015a",
@@ -66715,6 +66715,162 @@
       "source_title": "",
       "notes": "",
       "added_at": "2026-12-22T03:43:36.280056+00:00"
+    },
+    {
+      "id": "6dca96a10bb007ad",
+      "group": "obsoft",
+      "victim": "Company #9www.co********it.org",
+      "normalized_name": "company 9wwwcoitorg",
+      "date": "2026-12-22T04:19:36.990243Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-22T10:51:43.241704+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-22T10:51:43.241704+00:00"
+    },
+    {
+      "id": "a95127a4b8062450",
+      "group": "space bears",
+      "victim": "Athena Care Homes (UK) Limited",
+      "normalized_name": "athena care homes uk",
+      "date": "2026-12-22T04:19:41.702546Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-22T10:51:43.241732+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-22T10:51:43.241732+00:00"
+    },
+    {
+      "id": "cfe1fbe6dd3d2316",
+      "group": "space bears",
+      "victim": "Hallmark Luxury Care Homes",
+      "normalized_name": "hallmark luxury care homes",
+      "date": "2026-12-22T04:19:42.781286Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-22T10:51:43.241760+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-22T10:51:43.241760+00:00"
+    },
+    {
+      "id": "6971ea1f2d1c0ec1",
+      "group": "spirals",
+      "victim": "MediCard | AIA",
+      "normalized_name": "medicard aia",
+      "date": "2026-12-22T04:19:43.968467Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-22T10:51:43.241784+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-22T10:51:43.241784+00:00"
+    },
+    {
+      "id": "da7fa85f146538e1",
+      "group": "rhysida",
+      "victim": "DOMAR Construction & Development Ltd, Yehud, Israel",
+      "normalized_name": "domar construction development ltd yehud israel",
+      "date": "2026-12-22T09:19:25.171246Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-22T10:51:43.241810+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-22T10:51:43.241810+00:00"
+    },
+    {
+      "id": "41e6b2ad2d3d13a3",
+      "group": "run some wares",
+      "victim": "Anderson Industrial Engines Co., Inc.",
+      "normalized_name": "anderson industrial engines",
+      "date": "2026-12-22T10:21:01.807381Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-22T10:51:43.241840+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-22T10:51:43.241840+00:00"
     }
   ]
 }

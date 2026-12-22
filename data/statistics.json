@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-22T03:43:36.289929+00:00",
-  "total_unique_victims": 3062,
-  "total_recorded_claims": 3062,
+  "last_updated": "2026-12-22T10:51:43.251854+00:00",
+  "total_unique_victims": 3068,
+  "total_recorded_claims": 3068,
   "total_groups": 109,
   "victims_by_group": {
     "n0n": 575,
@@ -11,7 +11,7 @@
     "2027 dataleaks": 146,
     "inc ransom": 106,
     "vortex": 68,
-    "rhysida": 65,
+    "rhysida": 66,
     "brain cipher": 62,
     "leakeddata": 53,
     "pixelleaks": 52,
@@ -36,8 +36,8 @@
     "hyflock": 24,
     "genesis": 23,
     "climax": 23,
+    "space bears": 22,
     "dark project": 21,
-    "space bears": 20,
     "memory hole": 20,
     "ven0m": 19,
     "vexy": 18,
@@ -56,13 +56,13 @@
     "majinahanashi": 12,
     "eclipse": 12,
     "anubis": 12,
+    "obsoft": 12,
     "netrunner": 12,
     "redwire": 12,
     "tempest": 12,
     "global secret group": 11,
     "everstake": 11,
     "krybit": 11,
-    "obsoft": 11,
     "endzone": 11,
     "lamashtu": 11,
     "audit team": 10,
@@ -81,8 +81,8 @@
     "osiris2026": 7,
     "direwolf": 6,
     "the cabal": 6,
+    "spirals": 6,
     "handsome boy hacking club": 5,
-    "spirals": 5,
     "azur group": 5,
     "syntax": 5,
     "doommageddon": 4,
@@ -99,6 +99,7 @@
     "blackout": 2,
     "black eris": 2,
     "black nevas": 2,
+    "run some wares": 2,
     "money message": 2,
     "dragonforce": 1,
     "destello": 1,
@@ -111,16 +112,15 @@
     "securotrop": 1,
     "onslaught": 1,
     "sub-rosa": 1,
-    "run some wares": 1,
     "takeover": 1
   },
   "victims_by_status": {
-    "claimed": 3062
+    "claimed": 3068
   },
   "victims_by_country": {
-    "Unknown": 3062
+    "Unknown": 3068
   },
   "victims_by_sector": {
-    "Unknown": 3062
+    "Unknown": 3068
   }
 }

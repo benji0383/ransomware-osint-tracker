@@ -1,11 +1,11 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-22T03:43:36.289929+00:00
+**Last updated:** 2026-12-22T10:51:43.251854+00:00
 
 ## Overview
 
-- **Total unique victims:** 3062
-- **Total recorded claims:** 3062
+- **Total unique victims:** 3068
+- **Total recorded claims:** 3068
 - **Groups represented:** 109
 
 ## Victims by Ransomware Group
@@ -19,7 +19,7 @@
 | 5 | 2027 dataleaks | 146 |
 | 6 | inc ransom | 106 |
 | 7 | vortex | 68 |
-| 8 | rhysida | 65 |
+| 8 | rhysida | 66 |
 | 9 | brain cipher | 62 |
 | 10 | leakeddata | 53 |
 | 11 | pixelleaks | 52 |
@@ -44,8 +44,8 @@
 | 30 | hyflock | 24 |
 | 31 | genesis | 23 |
 | 32 | climax | 23 |
-| 33 | dark project | 21 |
-| 34 | space bears | 20 |
+| 33 | space bears | 22 |
+| 34 | dark project | 21 |
 | 35 | memory hole | 20 |
 | 36 | ven0m | 19 |
 | 37 | vexy | 18 |
@@ -64,13 +64,13 @@
 | 50 | majinahanashi | 12 |
 | 51 | eclipse | 12 |
 | 52 | anubis | 12 |
-| 53 | netrunner | 12 |
-| 54 | redwire | 12 |
-| 55 | tempest | 12 |
-| 56 | global secret group | 11 |
-| 57 | everstake | 11 |
-| 58 | krybit | 11 |
-| 59 | obsoft | 11 |
+| 53 | obsoft | 12 |
+| 54 | netrunner | 12 |
+| 55 | redwire | 12 |
+| 56 | tempest | 12 |
+| 57 | global secret group | 11 |
+| 58 | everstake | 11 |
+| 59 | krybit | 11 |
 | 60 | endzone | 11 |
 | 61 | lamashtu | 11 |
 | 62 | audit team | 10 |
@@ -89,8 +89,8 @@
 | 75 | osiris2026 | 7 |
 | 76 | direwolf | 6 |
 | 77 | the cabal | 6 |
-| 78 | handsome boy hacking club | 5 |
-| 79 | spirals | 5 |
+| 78 | spirals | 6 |
+| 79 | handsome boy hacking club | 5 |
 | 80 | azur group | 5 |
 | 81 | syntax | 5 |
 | 82 | doommageddon | 4 |
@@ -107,38 +107,38 @@
 | 93 | blackout | 2 |
 | 94 | black eris | 2 |
 | 95 | black nevas | 2 |
-| 96 | money message | 2 |
-| 97 | dragonforce | 1 |
-| 98 | destello | 1 |
-| 99 | daixin | 1 |
-| 100 | crypto24 | 1 |
-| 101 | fulcrumsec | 1 |
-| 102 | secp0 | 1 |
-| 103 | eraleign (apt73) | 1 |
-| 104 | clop | 1 |
-| 105 | securotrop | 1 |
-| 106 | onslaught | 1 |
-| 107 | sub-rosa | 1 |
-| 108 | run some wares | 1 |
+| 96 | run some wares | 2 |
+| 97 | money message | 2 |
+| 98 | dragonforce | 1 |
+| 99 | destello | 1 |
+| 100 | daixin | 1 |
+| 101 | crypto24 | 1 |
+| 102 | fulcrumsec | 1 |
+| 103 | secp0 | 1 |
+| 104 | eraleign (apt73) | 1 |
+| 105 | clop | 1 |
+| 106 | securotrop | 1 |
+| 107 | onslaught | 1 |
+| 108 | sub-rosa | 1 |
 | 109 | takeover | 1 |
 
 ## Victims by Status
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 3062 |
+| claimed | 3068 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 3062 |
+| Unknown | 3068 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 3062 |
+| Unknown | 3068 |
 
 ---
 
