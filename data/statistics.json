@@ -1,15 +1,15 @@
 {
-  "last_updated": "2026-12-21T22:55:41.674829+00:00",
-  "total_unique_victims": 3055,
-  "total_recorded_claims": 3055,
+  "last_updated": "2026-12-22T03:43:36.289929+00:00",
+  "total_unique_victims": 3062,
+  "total_recorded_claims": 3062,
   "total_groups": 109,
   "victims_by_group": {
     "n0n": 575,
     "bavacai": 292,
     "the gentlemen": 210,
-    "qilin": 165,
+    "qilin": 166,
     "2027 dataleaks": 146,
-    "inc ransom": 104,
+    "inc ransom": 106,
     "vortex": 68,
     "rhysida": 65,
     "brain cipher": 62,
@@ -36,9 +36,9 @@
     "hyflock": 24,
     "genesis": 23,
     "climax": 23,
+    "dark project": 21,
+    "space bears": 20,
     "memory hole": 20,
-    "dark project": 19,
-    "space bears": 19,
     "ven0m": 19,
     "vexy": 18,
     "scarlettgroup": 18,
@@ -66,9 +66,9 @@
     "endzone": 11,
     "lamashtu": 11,
     "audit team": 10,
+    "black x": 10,
     "gargona": 10,
     "deadlock": 9,
-    "black x": 9,
     "barracuda": 9,
     "takahashi": 9,
     "kotik": 9,
@@ -115,12 +115,12 @@
     "takeover": 1
   },
   "victims_by_status": {
-    "claimed": 3055
+    "claimed": 3062
   },
   "victims_by_country": {
-    "Unknown": 3055
+    "Unknown": 3062
   },
   "victims_by_sector": {
-    "Unknown": 3055
+    "Unknown": 3062
   }
 }

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T22:55:41.666123+00:00",
+  "last_updated": "2026-12-22T03:43:36.280323+00:00",
   "victims": [
     {
       "id": "8d6f4cfe791d015a",
@@ -66533,6 +66533,188 @@
       "source_title": "",
       "notes": "",
       "added_at": "2026-12-21T22:55:41.665943+00:00"
+    },
+    {
+      "id": "ddf0dbab8b48f5a8",
+      "group": "dark project",
+      "victim": "Premier Care Dental Management & Dental 365",
+      "normalized_name": "premier care dental management dental 365",
+      "date": "2026-12-21T23:18:42.128142Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-22T03:43:36.279906+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-22T03:43:36.279906+00:00"
+    },
+    {
+      "id": "038198fe9a65ebae",
+      "group": "dark project",
+      "victim": "Pioneer Drive Baptist Church",
+      "normalized_name": "pioneer drive baptist church",
+      "date": "2026-12-21T23:18:43.179664Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-22T03:43:36.279934+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-22T03:43:36.279934+00:00"
+    },
+    {
+      "id": "8e995dd647cb37ec",
+      "group": "space bears",
+      "victim": "Ravi Autos Sundar (Pvt) Ltd",
+      "normalized_name": "ravi autos sundar pvt",
+      "date": "2026-12-21T23:19:08.955860Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-22T03:43:36.279962+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-22T03:43:36.279962+00:00"
+    },
+    {
+      "id": "fa5c4478241dbc99",
+      "group": "qilin",
+      "victim": "ITS InfoCom",
+      "normalized_name": "its infocom",
+      "date": "2026-12-22T00:20:35.772186Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-22T03:43:36.279986+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-22T03:43:36.279986+00:00"
+    },
+    {
+      "id": "f1b1fb5f7e436e71",
+      "group": "inc ransom",
+      "victim": "Seneca Insurance",
+      "normalized_name": "seneca insurance",
+      "date": "2026-12-22T02:19:34.442621Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-22T03:43:36.280009+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-22T03:43:36.280009+00:00"
+    },
+    {
+      "id": "7a6c7cba6d673813",
+      "group": "black x",
+      "victim": "Bayawan City",
+      "normalized_name": "bayawan city",
+      "date": "2026-12-22T03:20:01.479461Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-22T03:43:36.280033+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-22T03:43:36.280033+00:00"
+    },
+    {
+      "id": "4d51ee83a29bed6f",
+      "group": "inc ransom",
+      "victim": "L & Co PLT",
+      "normalized_name": "l co plt",
+      "date": "2026-12-22T03:20:08.620839Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-22T03:43:36.280056+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-22T03:43:36.280056+00:00"
     }
   ]
 }

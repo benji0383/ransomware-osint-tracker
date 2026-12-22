@@ -1,11 +1,11 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-21T22:55:41.674829+00:00
+**Last updated:** 2026-12-22T03:43:36.289929+00:00
 
 ## Overview
 
-- **Total unique victims:** 3055
-- **Total recorded claims:** 3055
+- **Total unique victims:** 3062
+- **Total recorded claims:** 3062
 - **Groups represented:** 109
 
 ## Victims by Ransomware Group
@@ -15,9 +15,9 @@
 | 1 | n0n | 575 |
 | 2 | bavacai | 292 |
 | 3 | the gentlemen | 210 |
-| 4 | qilin | 165 |
+| 4 | qilin | 166 |
 | 5 | 2027 dataleaks | 146 |
-| 6 | inc ransom | 104 |
+| 6 | inc ransom | 106 |
 | 7 | vortex | 68 |
 | 8 | rhysida | 65 |
 | 9 | brain cipher | 62 |
@@ -44,9 +44,9 @@
 | 30 | hyflock | 24 |
 | 31 | genesis | 23 |
 | 32 | climax | 23 |
-| 33 | memory hole | 20 |
-| 34 | dark project | 19 |
-| 35 | space bears | 19 |
+| 33 | dark project | 21 |
+| 34 | space bears | 20 |
+| 35 | memory hole | 20 |
 | 36 | ven0m | 19 |
 | 37 | vexy | 18 |
 | 38 | scarlettgroup | 18 |
@@ -74,9 +74,9 @@
 | 60 | endzone | 11 |
 | 61 | lamashtu | 11 |
 | 62 | audit team | 10 |
-| 63 | gargona | 10 |
-| 64 | deadlock | 9 |
-| 65 | black x | 9 |
+| 63 | black x | 10 |
+| 64 | gargona | 10 |
+| 65 | deadlock | 9 |
 | 66 | barracuda | 9 |
 | 67 | takahashi | 9 |
 | 68 | kotik | 9 |
@@ -126,19 +126,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 3055 |
+| claimed | 3062 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 3055 |
+| Unknown | 3062 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 3055 |
+| Unknown | 3062 |
 
 ---
 
