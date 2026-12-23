@@ -1,11 +1,11 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-23T03:09:42.351854+00:00
+**Last updated:** 2026-12-23T10:04:26.065159+00:00
 
 ## Overview
 
-- **Total unique victims:** 3176
-- **Total recorded claims:** 3176
+- **Total unique victims:** 3179
+- **Total recorded claims:** 3179
 - **Groups represented:** 110
 
 ## Victims by Ransomware Group
@@ -15,7 +15,7 @@
 | 1 | n0n | 575 |
 | 2 | the gentlemen | 292 |
 | 3 | bavacai | 292 |
-| 4 | qilin | 166 |
+| 4 | qilin | 167 |
 | 5 | 2027 dataleaks | 146 |
 | 6 | inc ransom | 108 |
 | 7 | vortex | 68 |
@@ -39,9 +39,9 @@
 | 25 | whitearmor | 26 |
 | 26 | orova | 26 |
 | 27 | emperador | 25 |
-| 28 | everest | 25 |
-| 29 | interlock | 24 |
-| 30 | hyflock | 24 |
+| 28 | hyflock | 25 |
+| 29 | everest | 25 |
+| 30 | interlock | 24 |
 | 31 | climax | 24 |
 | 32 | genesis | 23 |
 | 33 | space bears | 22 |
@@ -87,9 +87,9 @@
 | 73 | shiba | 7 |
 | 74 | panzer | 7 |
 | 75 | osiris2026 | 7 |
-| 76 | direwolf | 6 |
-| 77 | the cabal | 6 |
-| 78 | spirals | 6 |
+| 76 | spirals | 7 |
+| 77 | direwolf | 6 |
+| 78 | the cabal | 6 |
 | 79 | handsome boy hacking club | 5 |
 | 80 | azur group | 5 |
 | 81 | syntax | 5 |
@@ -127,19 +127,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 3176 |
+| claimed | 3179 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 3176 |
+| Unknown | 3179 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 3176 |
+| Unknown | 3179 |
 
 ---
 

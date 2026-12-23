@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T03:09:42.336166+00:00",
+  "last_updated": "2026-12-23T10:04:26.023529+00:00",
   "victims": [
     {
       "id": "8d6f4cfe791d015a",
@@ -69679,6 +69679,84 @@
       "source_title": "",
       "notes": "",
       "added_at": "2026-12-23T03:09:42.335944+00:00"
+    },
+    {
+      "id": "7cc915565609e9a8",
+      "group": "spirals",
+      "victim": "MDFlow Systems",
+      "normalized_name": "mdflow systems",
+      "date": "2026-12-23T05:19:10.248129Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-23T10:04:26.023198+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-23T10:04:26.023198+00:00"
+    },
+    {
+      "id": "095361616705f3ad",
+      "group": "hyflock",
+      "victim": "Bridgeway, Inc. Data Breach",
+      "normalized_name": "bridgeway inc data breach",
+      "date": "2026-12-23T06:19:53.557775Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-23T10:04:26.023226+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-23T10:04:26.023226+00:00"
+    },
+    {
+      "id": "d72cbf4b84f2be89",
+      "group": "qilin",
+      "victim": "Collins Law",
+      "normalized_name": "collins law",
+      "date": "2026-12-23T09:19:52.642678Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-23T10:04:26.023254+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-23T10:04:26.023254+00:00"
     }
   ]
 }
