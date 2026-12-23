@@ -1,25 +1,25 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-23T10:04:26.065159+00:00
+**Last updated:** 2026-12-23T17:20:35.617526+00:00
 
 ## Overview
 
-- **Total unique victims:** 3179
-- **Total recorded claims:** 3179
-- **Groups represented:** 110
+- **Total unique victims:** 3206
+- **Total recorded claims:** 3206
+- **Groups represented:** 113
 
 ## Victims by Ransomware Group
 
 | Rank | Ransomware Group | Victims |
 | ---: | --- | ---: |
 | 1 | n0n | 575 |
-| 2 | the gentlemen | 292 |
+| 2 | the gentlemen | 296 |
 | 3 | bavacai | 292 |
-| 4 | qilin | 167 |
+| 4 | qilin | 170 |
 | 5 | 2027 dataleaks | 146 |
 | 6 | inc ransom | 108 |
-| 7 | vortex | 68 |
-| 8 | rhysida | 66 |
+| 7 | rhysida | 68 |
+| 8 | vortex | 68 |
 | 9 | brain cipher | 66 |
 | 10 | leakeddata | 53 |
 | 11 | pixelleaks | 52 |
@@ -29,7 +29,7 @@
 | 15 | soul | 37 |
 | 16 | alduin | 36 |
 | 17 | m3rx | 35 |
-| 18 | aurora | 32 |
+| 18 | aurora | 34 |
 | 19 | metaencryptor | 32 |
 | 20 | aoqin leaks | 32 |
 | 21 | pear | 31 |
@@ -46,11 +46,11 @@
 | 32 | genesis | 23 |
 | 33 | space bears | 22 |
 | 34 | dark project | 21 |
-| 35 | memory hole | 20 |
-| 36 | ven0m | 19 |
-| 37 | vexy | 18 |
-| 38 | scarlettgroup | 18 |
-| 39 | ransomhouse | 17 |
+| 35 | ransomhouse | 20 |
+| 36 | memory hole | 20 |
+| 37 | ven0m | 19 |
+| 38 | vexy | 18 |
+| 39 | scarlettgroup | 18 |
 | 40 | nightspire | 16 |
 | 41 | curious worm | 16 |
 | 42 | iah647 | 15 |
@@ -65,22 +65,22 @@
 | 51 | obsoft | 13 |
 | 52 | netrunner | 13 |
 | 53 | shard | 13 |
-| 54 | majinahanashi | 12 |
-| 55 | anubis | 12 |
-| 56 | redwire | 12 |
-| 57 | tempest | 12 |
-| 58 | everstake | 11 |
+| 54 | everstake | 12 |
+| 55 | majinahanashi | 12 |
+| 56 | anubis | 12 |
+| 57 | redwire | 12 |
+| 58 | tempest | 12 |
 | 59 | krybit | 11 |
 | 60 | endzone | 11 |
 | 61 | lamashtu | 11 |
 | 62 | audit team | 10 |
-| 63 | black x | 10 |
-| 64 | gargona | 10 |
-| 65 | deadlock | 9 |
-| 66 | barracuda | 9 |
-| 67 | takahashi | 9 |
-| 68 | kotik | 9 |
-| 69 | falcon | 8 |
+| 63 | falcon | 10 |
+| 64 | black x | 10 |
+| 65 | gargona | 10 |
+| 66 | deadlock | 9 |
+| 67 | barracuda | 9 |
+| 68 | takahashi | 9 |
+| 69 | kotik | 9 |
 | 70 | bravox | 8 |
 | 71 | silentvault | 8 |
 | 72 | h4x0r laab | 8 |
@@ -88,58 +88,61 @@
 | 74 | panzer | 7 |
 | 75 | osiris2026 | 7 |
 | 76 | spirals | 7 |
-| 77 | direwolf | 6 |
-| 78 | the cabal | 6 |
-| 79 | handsome boy hacking club | 5 |
-| 80 | azur group | 5 |
-| 81 | syntax | 5 |
-| 82 | doommageddon | 4 |
-| 83 | leaknet | 4 |
-| 84 | cloak | 4 |
-| 85 | morpheus | 4 |
-| 86 | insomnia | 4 |
-| 87 | kn0tt | 4 |
-| 88 | chaos | 3 |
-| 89 | puppeteer | 3 |
-| 90 | termite | 3 |
-| 91 | ailock | 3 |
-| 92 | redact | 2 |
-| 93 | beast | 2 |
-| 94 | blackout | 2 |
-| 95 | black eris | 2 |
-| 96 | black nevas | 2 |
-| 97 | run some wares | 2 |
-| 98 | money message | 2 |
-| 99 | dragonforce | 1 |
-| 100 | destello | 1 |
-| 101 | daixin | 1 |
-| 102 | crypto24 | 1 |
-| 103 | fulcrumsec | 1 |
-| 104 | secp0 | 1 |
-| 105 | eraleign (apt73) | 1 |
-| 106 | clop | 1 |
-| 107 | securotrop | 1 |
-| 108 | onslaught | 1 |
-| 109 | sub-rosa | 1 |
-| 110 | takeover | 1 |
+| 77 | x corp | 7 |
+| 78 | direwolf | 6 |
+| 79 | the cabal | 6 |
+| 80 | handsome boy hacking club | 5 |
+| 81 | azur group | 5 |
+| 82 | syntax | 5 |
+| 83 | doommageddon | 4 |
+| 84 | leaknet | 4 |
+| 85 | cloak | 4 |
+| 86 | morpheus | 4 |
+| 87 | insomnia | 4 |
+| 88 | kn0tt | 4 |
+| 89 | chaos | 3 |
+| 90 | puppeteer | 3 |
+| 91 | termite | 3 |
+| 92 | ailock | 3 |
+| 93 | redact | 2 |
+| 94 | beast | 2 |
+| 95 | blackout | 2 |
+| 96 | black eris | 2 |
+| 97 | black nevas | 2 |
+| 98 | run some wares | 2 |
+| 99 | money message | 2 |
+| 100 | paradox | 2 |
+| 101 | dragonforce | 1 |
+| 102 | destello | 1 |
+| 103 | daixin | 1 |
+| 104 | crypto24 | 1 |
+| 105 | fulcrumsec | 1 |
+| 106 | secp0 | 1 |
+| 107 | eraleign (apt73) | 1 |
+| 108 | clop | 1 |
+| 109 | securotrop | 1 |
+| 110 | onslaught | 1 |
+| 111 | sub-rosa | 1 |
+| 112 | takeover | 1 |
+| 113 | ivy glimmer | 1 |
 
 ## Victims by Status
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 3179 |
+| claimed | 3206 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 3179 |
+| Unknown | 3206 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 3179 |
+| Unknown | 3206 |
 
 ---
 

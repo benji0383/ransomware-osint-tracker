@@ -1,17 +1,17 @@
 {
-  "last_updated": "2026-12-23T10:04:26.065159+00:00",
-  "total_unique_victims": 3179,
-  "total_recorded_claims": 3179,
-  "total_groups": 110,
+  "last_updated": "2026-12-23T17:20:35.617526+00:00",
+  "total_unique_victims": 3206,
+  "total_recorded_claims": 3206,
+  "total_groups": 113,
   "victims_by_group": {
     "n0n": 575,
-    "the gentlemen": 292,
+    "the gentlemen": 296,
     "bavacai": 292,
-    "qilin": 167,
+    "qilin": 170,
     "2027 dataleaks": 146,
     "inc ransom": 108,
+    "rhysida": 68,
     "vortex": 68,
-    "rhysida": 66,
     "brain cipher": 66,
     "leakeddata": 53,
     "pixelleaks": 52,
@@ -21,7 +21,7 @@
     "soul": 37,
     "alduin": 36,
     "m3rx": 35,
-    "aurora": 32,
+    "aurora": 34,
     "metaencryptor": 32,
     "aoqin leaks": 32,
     "pear": 31,
@@ -38,11 +38,11 @@
     "genesis": 23,
     "space bears": 22,
     "dark project": 21,
+    "ransomhouse": 20,
     "memory hole": 20,
     "ven0m": 19,
     "vexy": 18,
     "scarlettgroup": 18,
-    "ransomhouse": 17,
     "nightspire": 16,
     "curious worm": 16,
     "iah647": 15,
@@ -57,22 +57,22 @@
     "obsoft": 13,
     "netrunner": 13,
     "shard": 13,
+    "everstake": 12,
     "majinahanashi": 12,
     "anubis": 12,
     "redwire": 12,
     "tempest": 12,
-    "everstake": 11,
     "krybit": 11,
     "endzone": 11,
     "lamashtu": 11,
     "audit team": 10,
+    "falcon": 10,
     "black x": 10,
     "gargona": 10,
     "deadlock": 9,
     "barracuda": 9,
     "takahashi": 9,
     "kotik": 9,
-    "falcon": 8,
     "bravox": 8,
     "silentvault": 8,
     "h4x0r laab": 8,
@@ -80,6 +80,7 @@
     "panzer": 7,
     "osiris2026": 7,
     "spirals": 7,
+    "x corp": 7,
     "direwolf": 6,
     "the cabal": 6,
     "handsome boy hacking club": 5,
@@ -102,6 +103,7 @@
     "black nevas": 2,
     "run some wares": 2,
     "money message": 2,
+    "paradox": 2,
     "dragonforce": 1,
     "destello": 1,
     "daixin": 1,
@@ -113,15 +115,16 @@
     "securotrop": 1,
     "onslaught": 1,
     "sub-rosa": 1,
-    "takeover": 1
+    "takeover": 1,
+    "ivy glimmer": 1
   },
   "victims_by_status": {
-    "claimed": 3179
+    "claimed": 3206
   },
   "victims_by_country": {
-    "Unknown": 3179
+    "Unknown": 3206
   },
   "victims_by_sector": {
-    "Unknown": 3179
+    "Unknown": 3206
   }
 }
