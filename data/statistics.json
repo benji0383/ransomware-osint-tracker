@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-23T17:20:35.617526+00:00",
-  "total_unique_victims": 3206,
-  "total_recorded_claims": 3206,
+  "last_updated": "2026-12-23T22:04:04.747038+00:00",
+  "total_unique_victims": 3238,
+  "total_recorded_claims": 3238,
   "total_groups": 113,
   "victims_by_group": {
-    "n0n": 575,
+    "n0n": 597,
     "the gentlemen": 296,
     "bavacai": 292,
     "qilin": 170,
@@ -12,12 +12,12 @@
     "inc ransom": 108,
     "rhysida": 68,
     "vortex": 68,
-    "brain cipher": 66,
+    "brain cipher": 67,
     "leakeddata": 53,
     "pixelleaks": 52,
     "akira": 50,
+    "play": 47,
     "booba team": 44,
-    "play": 43,
     "soul": 37,
     "alduin": 36,
     "m3rx": 35,
@@ -36,18 +36,18 @@
     "interlock": 24,
     "climax": 24,
     "genesis": 23,
+    "vexy": 22,
     "space bears": 22,
     "dark project": 21,
     "ransomhouse": 20,
     "memory hole": 20,
     "ven0m": 19,
-    "vexy": 18,
     "scarlettgroup": 18,
     "nightspire": 16,
     "curious worm": 16,
+    "global secret group": 15,
     "iah647": 15,
     "sanguis": 15,
-    "global secret group": 14,
     "payload": 14,
     "gorgona": 14,
     "payoutsking": 13,
@@ -119,12 +119,12 @@
     "ivy glimmer": 1
   },
   "victims_by_status": {
-    "claimed": 3206
+    "claimed": 3238
   },
   "victims_by_country": {
-    "Unknown": 3206
+    "Unknown": 3238
   },
   "victims_by_sector": {
-    "Unknown": 3206
+    "Unknown": 3238
   }
 }

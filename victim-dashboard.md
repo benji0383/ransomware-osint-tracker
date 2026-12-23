@@ -1,18 +1,18 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-23T17:20:35.617526+00:00
+**Last updated:** 2026-12-23T22:04:04.747038+00:00
 
 ## Overview
 
-- **Total unique victims:** 3206
-- **Total recorded claims:** 3206
+- **Total unique victims:** 3238
+- **Total recorded claims:** 3238
 - **Groups represented:** 113
 
 ## Victims by Ransomware Group
 
 | Rank | Ransomware Group | Victims |
 | ---: | --- | ---: |
-| 1 | n0n | 575 |
+| 1 | n0n | 597 |
 | 2 | the gentlemen | 296 |
 | 3 | bavacai | 292 |
 | 4 | qilin | 170 |
@@ -20,12 +20,12 @@
 | 6 | inc ransom | 108 |
 | 7 | rhysida | 68 |
 | 8 | vortex | 68 |
-| 9 | brain cipher | 66 |
+| 9 | brain cipher | 67 |
 | 10 | leakeddata | 53 |
 | 11 | pixelleaks | 52 |
 | 12 | akira | 50 |
-| 13 | booba team | 44 |
-| 14 | play | 43 |
+| 13 | play | 47 |
+| 14 | booba team | 44 |
 | 15 | soul | 37 |
 | 16 | alduin | 36 |
 | 17 | m3rx | 35 |
@@ -44,18 +44,18 @@
 | 30 | interlock | 24 |
 | 31 | climax | 24 |
 | 32 | genesis | 23 |
-| 33 | space bears | 22 |
-| 34 | dark project | 21 |
-| 35 | ransomhouse | 20 |
-| 36 | memory hole | 20 |
-| 37 | ven0m | 19 |
-| 38 | vexy | 18 |
+| 33 | vexy | 22 |
+| 34 | space bears | 22 |
+| 35 | dark project | 21 |
+| 36 | ransomhouse | 20 |
+| 37 | memory hole | 20 |
+| 38 | ven0m | 19 |
 | 39 | scarlettgroup | 18 |
 | 40 | nightspire | 16 |
 | 41 | curious worm | 16 |
-| 42 | iah647 | 15 |
-| 43 | sanguis | 15 |
-| 44 | global secret group | 14 |
+| 42 | global secret group | 15 |
+| 43 | iah647 | 15 |
+| 44 | sanguis | 15 |
 | 45 | payload | 14 |
 | 46 | gorgona | 14 |
 | 47 | payoutsking | 13 |
@@ -130,19 +130,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 3206 |
+| claimed | 3238 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 3206 |
+| Unknown | 3238 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 3206 |
+| Unknown | 3238 |
 
 ---
 
