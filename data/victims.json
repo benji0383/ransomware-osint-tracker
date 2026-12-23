@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T22:49:48.191726+00:00",
+  "last_updated": "2026-12-23T03:09:42.336166+00:00",
   "victims": [
     {
       "id": "8d6f4cfe791d015a",
@@ -69445,6 +69445,240 @@
       "source_title": "",
       "notes": "",
       "added_at": "2026-12-22T22:49:48.191528+00:00"
+    },
+    {
+      "id": "d8dad7ffc7ea325b",
+      "group": "the gentlemen",
+      "victim": "MAG Mannheimer",
+      "normalized_name": "mag mannheimer",
+      "date": "2026-12-22T23:24:22.626499Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-23T03:09:42.335617+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-23T03:09:42.335617+00:00"
+    },
+    {
+      "id": "be13ff24be54c060",
+      "group": "the gentlemen",
+      "victim": "SG Stores",
+      "normalized_name": "sg stores",
+      "date": "2026-12-22T23:24:23.674318Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-23T03:09:42.335655+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-23T03:09:42.335655+00:00"
+    },
+    {
+      "id": "8ff860109294584b",
+      "group": "the gentlemen",
+      "victim": "Sunay Yildirim",
+      "normalized_name": "sunay yildirim",
+      "date": "2026-12-22T23:36:20.989730Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-23T03:09:42.335694+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-23T03:09:42.335694+00:00"
+    },
+    {
+      "id": "0b87750932cc718c",
+      "group": "the gentlemen",
+      "victim": "Ostdeutsche Psychotherapeutenkammer",
+      "normalized_name": "ostdeutsche psychotherapeutenkammer",
+      "date": "2026-12-23T00:48:26.825967Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-23T03:09:42.335733+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-23T03:09:42.335733+00:00"
+    },
+    {
+      "id": "76c4d7842f31336c",
+      "group": "the gentlemen",
+      "victim": "Neurologie Psychiatrie",
+      "normalized_name": "neurologie psychiatrie",
+      "date": "2026-12-23T00:48:27.952515Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-23T03:09:42.335773+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-23T03:09:42.335773+00:00"
+    },
+    {
+      "id": "123c19109b500c0e",
+      "group": "the gentlemen",
+      "victim": "BInfinite",
+      "normalized_name": "binfinite",
+      "date": "2026-12-23T00:48:28.995151Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-23T03:09:42.335818+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-23T03:09:42.335818+00:00"
+    },
+    {
+      "id": "cecf2d66f6444321",
+      "group": "the gentlemen",
+      "victim": "New Tech Global",
+      "normalized_name": "new tech global",
+      "date": "2026-12-23T00:48:30.068077Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-23T03:09:42.335855+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-23T03:09:42.335855+00:00"
+    },
+    {
+      "id": "e07e70159583845a",
+      "group": "the gentlemen",
+      "victim": "IML Group",
+      "normalized_name": "iml group",
+      "date": "2026-12-23T00:48:31.085310Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-23T03:09:42.335904+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-23T03:09:42.335904+00:00"
+    },
+    {
+      "id": "f11b546795d0f872",
+      "group": "the gentlemen",
+      "victim": "Miriam Minas Mercedes Benz",
+      "normalized_name": "miriam minas mercedes benz",
+      "date": "2026-12-23T00:48:32.193793Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-23T03:09:42.335944+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-23T03:09:42.335944+00:00"
     }
   ]
 }
