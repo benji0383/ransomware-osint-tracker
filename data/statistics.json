@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-24T02:40:11.315078+00:00",
-  "total_unique_victims": 3252,
-  "total_recorded_claims": 3252,
+  "last_updated": "2026-12-24T09:26:35.600873+00:00",
+  "total_unique_victims": 3258,
+  "total_recorded_claims": 3258,
   "total_groups": 113,
   "victims_by_group": {
     "n0n": 597,
@@ -18,9 +18,9 @@
     "akira": 50,
     "play": 47,
     "booba team": 44,
+    "everest": 41,
     "soul": 37,
     "alduin": 36,
-    "everest": 35,
     "m3rx": 35,
     "aurora": 34,
     "metaencryptor": 33,
@@ -119,12 +119,12 @@
     "ivy glimmer": 1
   },
   "victims_by_status": {
-    "claimed": 3252
+    "claimed": 3258
   },
   "victims_by_country": {
-    "Unknown": 3252
+    "Unknown": 3258
   },
   "victims_by_sector": {
-    "Unknown": 3252
+    "Unknown": 3258
   }
 }

@@ -1,11 +1,11 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-24T02:40:11.315078+00:00
+**Last updated:** 2026-12-24T09:26:35.600873+00:00
 
 ## Overview
 
-- **Total unique victims:** 3252
-- **Total recorded claims:** 3252
+- **Total unique victims:** 3258
+- **Total recorded claims:** 3258
 - **Groups represented:** 113
 
 ## Victims by Ransomware Group
@@ -26,9 +26,9 @@
 | 12 | akira | 50 |
 | 13 | play | 47 |
 | 14 | booba team | 44 |
-| 15 | soul | 37 |
-| 16 | alduin | 36 |
-| 17 | everest | 35 |
+| 15 | everest | 41 |
+| 16 | soul | 37 |
+| 17 | alduin | 36 |
 | 18 | m3rx | 35 |
 | 19 | aurora | 34 |
 | 20 | metaencryptor | 33 |
@@ -130,19 +130,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 3252 |
+| claimed | 3258 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 3252 |
+| Unknown | 3258 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 3252 |
+| Unknown | 3258 |
 
 ---
 
