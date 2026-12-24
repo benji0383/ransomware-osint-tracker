@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T16:45:28.123330+00:00",
+  "last_updated": "2026-12-24T21:52:20.060177+00:00",
   "victims": [
     {
       "id": "8d6f4cfe791d015a",
@@ -72123,6 +72123,240 @@
       "source_title": "",
       "notes": "",
       "added_at": "2026-12-24T16:45:28.123119+00:00"
+    },
+    {
+      "id": "5a52512edc0ac4e0",
+      "group": "eclipse",
+      "victim": "Podt Alplain Group",
+      "normalized_name": "podt alplain group",
+      "date": "2026-12-24T19:19:33.600447Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-24T21:52:20.059599+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-24T21:52:20.059599+00:00"
+    },
+    {
+      "id": "1c4fd54ddf166276",
+      "group": "eclipse",
+      "victim": "ALANOD GmbH & Co. KG",
+      "normalized_name": "alanod gmbh co kg",
+      "date": "2026-12-24T19:19:34.777710Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-24T21:52:20.059640+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-24T21:52:20.059640+00:00"
+    },
+    {
+      "id": "641d7ad27e202eff",
+      "group": "eclipse",
+      "victim": "Carolina Warehousing LLC",
+      "normalized_name": "carolina warehousing",
+      "date": "2026-12-24T19:19:35.894052Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-24T21:52:20.059682+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-24T21:52:20.059682+00:00"
+    },
+    {
+      "id": "26885832a6bb921a",
+      "group": "eclipse",
+      "victim": "Shanghai Yutian Guanjia Technology (\"Mobitech\")",
+      "normalized_name": "shanghai yutian guanjia technology mobitech",
+      "date": "2026-12-24T19:19:36.896574Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-24T21:52:20.059724+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-24T21:52:20.059724+00:00"
+    },
+    {
+      "id": "24036a0efc6db278",
+      "group": "eclipse",
+      "victim": "Adient US LLC",
+      "normalized_name": "adient us",
+      "date": "2026-12-24T19:19:37.978549Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-24T21:52:20.059767+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-24T21:52:20.059767+00:00"
+    },
+    {
+      "id": "ec5418835fd029fd",
+      "group": "vexy",
+      "victim": "TUS Network",
+      "normalized_name": "tus network",
+      "date": "2026-12-24T19:20:04.137444Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-24T21:52:20.059805+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-24T21:52:20.059805+00:00"
+    },
+    {
+      "id": "4cf482d2052a8d1f",
+      "group": "vexy",
+      "victim": "Regard Caméra",
+      "normalized_name": "regard caméra",
+      "date": "2026-12-24T19:20:05.286873Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-24T21:52:20.059842+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-24T21:52:20.059842+00:00"
+    },
+    {
+      "id": "deb07cdab4599f3a",
+      "group": "falcon",
+      "victim": "Conduent Incorporated",
+      "normalized_name": "conduent",
+      "date": "2026-12-24T20:20:09.849490Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-24T21:52:20.059886+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-24T21:52:20.059886+00:00"
+    },
+    {
+      "id": "be3db0034644afcf",
+      "group": "qilin",
+      "victim": "Canadian Fruit & Produce",
+      "normalized_name": "canadian fruit produce",
+      "date": "2026-12-24T20:20:33.592220Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-24T21:52:20.059926+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-24T21:52:20.059926+00:00"
     }
   ]
 }
