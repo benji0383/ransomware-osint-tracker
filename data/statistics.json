@@ -1,23 +1,23 @@
 {
-  "last_updated": "2026-12-24T09:26:35.600873+00:00",
-  "total_unique_victims": 3258,
-  "total_recorded_claims": 3258,
-  "total_groups": 113,
+  "last_updated": "2026-12-24T16:45:28.139441+00:00",
+  "total_unique_victims": 3270,
+  "total_recorded_claims": 3270,
+  "total_groups": 114,
   "victims_by_group": {
     "n0n": 597,
-    "the gentlemen": 296,
+    "the gentlemen": 297,
     "bavacai": 292,
     "qilin": 171,
     "2027 dataleaks": 146,
-    "inc ransom": 108,
-    "rhysida": 68,
+    "inc ransom": 109,
+    "rhysida": 69,
     "vortex": 68,
     "brain cipher": 67,
-    "leakeddata": 53,
+    "leakeddata": 54,
     "pixelleaks": 52,
     "akira": 50,
+    "booba team": 49,
     "play": 47,
-    "booba team": 44,
     "everest": 41,
     "soul": 37,
     "alduin": 36,
@@ -26,8 +26,8 @@
     "metaencryptor": 33,
     "aoqin leaks": 32,
     "pear": 31,
+    "lockbit5": 30,
     "safepay": 30,
-    "lockbit5": 29,
     "inception": 28,
     "whitearmor": 26,
     "orova": 26,
@@ -54,12 +54,12 @@
     "wallstreet": 13,
     "byod": 13,
     "eclipse": 13,
+    "anubis": 13,
     "obsoft": 13,
     "netrunner": 13,
     "shard": 13,
     "everstake": 12,
     "majinahanashi": 12,
-    "anubis": 12,
     "redwire": 12,
     "tempest": 12,
     "krybit": 11,
@@ -116,15 +116,16 @@
     "onslaught": 1,
     "sub-rosa": 1,
     "takeover": 1,
-    "ivy glimmer": 1
+    "ivy glimmer": 1,
+    "abyss-data": 1
   },
   "victims_by_status": {
-    "claimed": 3258
+    "claimed": 3270
   },
   "victims_by_country": {
-    "Unknown": 3258
+    "Unknown": 3270
   },
   "victims_by_sector": {
-    "Unknown": 3258
+    "Unknown": 3270
   }
 }

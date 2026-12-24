@@ -1,31 +1,31 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-24T09:26:35.600873+00:00
+**Last updated:** 2026-12-24T16:45:28.139441+00:00
 
 ## Overview
 
-- **Total unique victims:** 3258
-- **Total recorded claims:** 3258
-- **Groups represented:** 113
+- **Total unique victims:** 3270
+- **Total recorded claims:** 3270
+- **Groups represented:** 114
 
 ## Victims by Ransomware Group
 
 | Rank | Ransomware Group | Victims |
 | ---: | --- | ---: |
 | 1 | n0n | 597 |
-| 2 | the gentlemen | 296 |
+| 2 | the gentlemen | 297 |
 | 3 | bavacai | 292 |
 | 4 | qilin | 171 |
 | 5 | 2027 dataleaks | 146 |
-| 6 | inc ransom | 108 |
-| 7 | rhysida | 68 |
+| 6 | inc ransom | 109 |
+| 7 | rhysida | 69 |
 | 8 | vortex | 68 |
 | 9 | brain cipher | 67 |
-| 10 | leakeddata | 53 |
+| 10 | leakeddata | 54 |
 | 11 | pixelleaks | 52 |
 | 12 | akira | 50 |
-| 13 | play | 47 |
-| 14 | booba team | 44 |
+| 13 | booba team | 49 |
+| 14 | play | 47 |
 | 15 | everest | 41 |
 | 16 | soul | 37 |
 | 17 | alduin | 36 |
@@ -34,8 +34,8 @@
 | 20 | metaencryptor | 33 |
 | 21 | aoqin leaks | 32 |
 | 22 | pear | 31 |
-| 23 | safepay | 30 |
-| 24 | lockbit5 | 29 |
+| 23 | lockbit5 | 30 |
+| 24 | safepay | 30 |
 | 25 | inception | 28 |
 | 26 | whitearmor | 26 |
 | 27 | orova | 26 |
@@ -62,12 +62,12 @@
 | 48 | wallstreet | 13 |
 | 49 | byod | 13 |
 | 50 | eclipse | 13 |
-| 51 | obsoft | 13 |
-| 52 | netrunner | 13 |
-| 53 | shard | 13 |
-| 54 | everstake | 12 |
-| 55 | majinahanashi | 12 |
-| 56 | anubis | 12 |
+| 51 | anubis | 13 |
+| 52 | obsoft | 13 |
+| 53 | netrunner | 13 |
+| 54 | shard | 13 |
+| 55 | everstake | 12 |
+| 56 | majinahanashi | 12 |
 | 57 | redwire | 12 |
 | 58 | tempest | 12 |
 | 59 | krybit | 11 |
@@ -125,24 +125,25 @@
 | 111 | sub-rosa | 1 |
 | 112 | takeover | 1 |
 | 113 | ivy glimmer | 1 |
+| 114 | abyss-data | 1 |
 
 ## Victims by Status
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 3258 |
+| claimed | 3270 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 3258 |
+| Unknown | 3270 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 3258 |
+| Unknown | 3270 |
 
 ---
 
