@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-23T22:04:04.747038+00:00",
-  "total_unique_victims": 3238,
-  "total_recorded_claims": 3238,
+  "last_updated": "2026-12-24T02:40:11.315078+00:00",
+  "total_unique_victims": 3252,
+  "total_recorded_claims": 3252,
   "total_groups": 113,
   "victims_by_group": {
     "n0n": 597,
     "the gentlemen": 296,
     "bavacai": 292,
-    "qilin": 170,
+    "qilin": 171,
     "2027 dataleaks": 146,
     "inc ransom": 108,
     "rhysida": 68,
@@ -20,9 +20,10 @@
     "booba team": 44,
     "soul": 37,
     "alduin": 36,
+    "everest": 35,
     "m3rx": 35,
     "aurora": 34,
-    "metaencryptor": 32,
+    "metaencryptor": 33,
     "aoqin leaks": 32,
     "pear": 31,
     "safepay": 30,
@@ -32,7 +33,6 @@
     "orova": 26,
     "emperador": 25,
     "hyflock": 25,
-    "everest": 25,
     "interlock": 24,
     "climax": 24,
     "genesis": 23,
@@ -45,9 +45,9 @@
     "scarlettgroup": 18,
     "nightspire": 16,
     "curious worm": 16,
+    "sanguis": 16,
     "global secret group": 15,
     "iah647": 15,
-    "sanguis": 15,
     "payload": 14,
     "gorgona": 14,
     "payoutsking": 13,
@@ -76,12 +76,12 @@
     "bravox": 8,
     "silentvault": 8,
     "h4x0r laab": 8,
+    "direwolf": 7,
     "shiba": 7,
     "panzer": 7,
     "osiris2026": 7,
     "spirals": 7,
     "x corp": 7,
-    "direwolf": 6,
     "the cabal": 6,
     "handsome boy hacking club": 5,
     "azur group": 5,
@@ -119,12 +119,12 @@
     "ivy glimmer": 1
   },
   "victims_by_status": {
-    "claimed": 3238
+    "claimed": 3252
   },
   "victims_by_country": {
-    "Unknown": 3238
+    "Unknown": 3252
   },
   "victims_by_sector": {
-    "Unknown": 3238
+    "Unknown": 3252
   }
 }

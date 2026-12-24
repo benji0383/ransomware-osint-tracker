@@ -1,11 +1,11 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-23T22:04:04.747038+00:00
+**Last updated:** 2026-12-24T02:40:11.315078+00:00
 
 ## Overview
 
-- **Total unique victims:** 3238
-- **Total recorded claims:** 3238
+- **Total unique victims:** 3252
+- **Total recorded claims:** 3252
 - **Groups represented:** 113
 
 ## Victims by Ransomware Group
@@ -15,7 +15,7 @@
 | 1 | n0n | 597 |
 | 2 | the gentlemen | 296 |
 | 3 | bavacai | 292 |
-| 4 | qilin | 170 |
+| 4 | qilin | 171 |
 | 5 | 2027 dataleaks | 146 |
 | 6 | inc ransom | 108 |
 | 7 | rhysida | 68 |
@@ -28,19 +28,19 @@
 | 14 | booba team | 44 |
 | 15 | soul | 37 |
 | 16 | alduin | 36 |
-| 17 | m3rx | 35 |
-| 18 | aurora | 34 |
-| 19 | metaencryptor | 32 |
-| 20 | aoqin leaks | 32 |
-| 21 | pear | 31 |
-| 22 | safepay | 30 |
-| 23 | lockbit5 | 29 |
-| 24 | inception | 28 |
-| 25 | whitearmor | 26 |
-| 26 | orova | 26 |
-| 27 | emperador | 25 |
-| 28 | hyflock | 25 |
-| 29 | everest | 25 |
+| 17 | everest | 35 |
+| 18 | m3rx | 35 |
+| 19 | aurora | 34 |
+| 20 | metaencryptor | 33 |
+| 21 | aoqin leaks | 32 |
+| 22 | pear | 31 |
+| 23 | safepay | 30 |
+| 24 | lockbit5 | 29 |
+| 25 | inception | 28 |
+| 26 | whitearmor | 26 |
+| 27 | orova | 26 |
+| 28 | emperador | 25 |
+| 29 | hyflock | 25 |
 | 30 | interlock | 24 |
 | 31 | climax | 24 |
 | 32 | genesis | 23 |
@@ -53,9 +53,9 @@
 | 39 | scarlettgroup | 18 |
 | 40 | nightspire | 16 |
 | 41 | curious worm | 16 |
-| 42 | global secret group | 15 |
-| 43 | iah647 | 15 |
-| 44 | sanguis | 15 |
+| 42 | sanguis | 16 |
+| 43 | global secret group | 15 |
+| 44 | iah647 | 15 |
 | 45 | payload | 14 |
 | 46 | gorgona | 14 |
 | 47 | payoutsking | 13 |
@@ -84,12 +84,12 @@
 | 70 | bravox | 8 |
 | 71 | silentvault | 8 |
 | 72 | h4x0r laab | 8 |
-| 73 | shiba | 7 |
-| 74 | panzer | 7 |
-| 75 | osiris2026 | 7 |
-| 76 | spirals | 7 |
-| 77 | x corp | 7 |
-| 78 | direwolf | 6 |
+| 73 | direwolf | 7 |
+| 74 | shiba | 7 |
+| 75 | panzer | 7 |
+| 76 | osiris2026 | 7 |
+| 77 | spirals | 7 |
+| 78 | x corp | 7 |
 | 79 | the cabal | 6 |
 | 80 | handsome boy hacking club | 5 |
 | 81 | azur group | 5 |
@@ -130,19 +130,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 3238 |
+| claimed | 3252 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 3238 |
+| Unknown | 3252 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 3238 |
+| Unknown | 3252 |
 
 ---
 

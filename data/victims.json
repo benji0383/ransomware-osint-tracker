@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T22:04:04.730973+00:00",
+  "last_updated": "2026-12-24T02:40:11.302085+00:00",
   "victims": [
     {
       "id": "8d6f4cfe791d015a",
@@ -71291,6 +71291,370 @@
       "source_title": "",
       "notes": "",
       "added_at": "2026-12-23T22:04:04.730737+00:00"
+    },
+    {
+      "id": "9008d269a96626a1",
+      "group": "metaencryptor",
+      "victim": "Detego Global",
+      "normalized_name": "detego global",
+      "date": "2026-12-23T22:20:05.368360Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-24T02:40:11.301388+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-24T02:40:11.301388+00:00"
+    },
+    {
+      "id": "ced5558b9f82dd0c",
+      "group": "direwolf",
+      "victim": "Audio-Digest Foundation",
+      "normalized_name": "audiodigest foundation",
+      "date": "2026-12-23T23:19:15.323800Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-24T02:40:11.301417+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-24T02:40:11.301417+00:00"
+    },
+    {
+      "id": "78494ddaf48afcf0",
+      "group": "sanguis",
+      "victim": "ISCC / JAROUDI GROUP",
+      "normalized_name": "iscc jaroudi group",
+      "date": "2026-12-24T00:20:12.219051Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-24T02:40:11.301450+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-24T02:40:11.301450+00:00"
+    },
+    {
+      "id": "6189c392c37bb4ba",
+      "group": "qilin",
+      "victim": "SUN Automation Group",
+      "normalized_name": "sun automation group",
+      "date": "2026-12-24T01:21:19.902459Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-24T02:40:11.301479+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-24T02:40:11.301479+00:00"
+    },
+    {
+      "id": "1bd90f565492d7e8",
+      "group": "everest",
+      "victim": "Raines Feldman Littrell LLP",
+      "normalized_name": "raines feldman littrell llp",
+      "date": "2026-12-24T02:22:19.892032Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-24T02:40:11.301519+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-24T02:40:11.301519+00:00"
+    },
+    {
+      "id": "40ee5d987e32f38c",
+      "group": "everest",
+      "victim": "Biomedical Equipment",
+      "normalized_name": "biomedical equipment",
+      "date": "2026-12-24T02:22:21.049306Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-24T02:40:11.301554+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-24T02:40:11.301554+00:00"
+    },
+    {
+      "id": "83550442a290e737",
+      "group": "everest",
+      "victim": "Esquire Deposition Solutions",
+      "normalized_name": "esquire deposition solutions",
+      "date": "2026-12-24T02:22:23.507442Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-24T02:40:11.301584+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-24T02:40:11.301584+00:00"
+    },
+    {
+      "id": "9f39b639669ade11",
+      "group": "everest",
+      "victim": "Hankins Eastup Deaton Tonn Seay & Scarborough",
+      "normalized_name": "hankins eastup deaton tonn seay scarborough",
+      "date": "2026-12-24T02:22:24.498586Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-24T02:40:11.301629+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-24T02:40:11.301629+00:00"
+    },
+    {
+      "id": "a9968d53a0f1cb01",
+      "group": "everest",
+      "victim": "Benincasa Law Firm",
+      "normalized_name": "benincasa law firm",
+      "date": "2026-12-24T02:22:26.724238Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-24T02:40:11.301665+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-24T02:40:11.301665+00:00"
+    },
+    {
+      "id": "e6f7c56f30d38af8",
+      "group": "everest",
+      "victim": "Answering Legal",
+      "normalized_name": "answering legal",
+      "date": "2026-12-24T02:22:29.854523Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-24T02:40:11.301693+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-24T02:40:11.301693+00:00"
+    },
+    {
+      "id": "a7dec64426ec7287",
+      "group": "everest",
+      "victim": "Column Case Management",
+      "normalized_name": "column case management",
+      "date": "2026-12-24T02:22:36.283393Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-24T02:40:11.301722+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-24T02:40:11.301722+00:00"
+    },
+    {
+      "id": "8461325690b76cb0",
+      "group": "everest",
+      "victim": "Southern Oak Insurance",
+      "normalized_name": "southern oak insurance",
+      "date": "2026-12-24T02:22:47.642913Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-24T02:40:11.301755+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-24T02:40:11.301755+00:00"
+    },
+    {
+      "id": "08a58a8ade2ccafc",
+      "group": "everest",
+      "victim": "Pacific Coast Title Company",
+      "normalized_name": "pacific coast title",
+      "date": "2026-12-24T02:22:55.180627Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-24T02:40:11.301788+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-24T02:40:11.301788+00:00"
+    },
+    {
+      "id": "89359db881605762",
+      "group": "everest",
+      "victim": "Reddy Neumann Brown PC",
+      "normalized_name": "reddy neumann brown pc",
+      "date": "2026-12-24T02:22:56.366097Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-24T02:40:11.301819+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-24T02:40:11.301819+00:00"
     }
   ]
 }
