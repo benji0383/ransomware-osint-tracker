@@ -1,11 +1,11 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-25T09:11:09.193139+00:00
+**Last updated:** 2026-12-25T16:37:53.047548+00:00
 
 ## Overview
 
-- **Total unique victims:** 3290
-- **Total recorded claims:** 3290
+- **Total unique victims:** 3307
+- **Total recorded claims:** 3307
 - **Groups represented:** 114
 
 ## Victims by Ransomware Group
@@ -13,12 +13,12 @@
 | Rank | Ransomware Group | Victims |
 | ---: | --- | ---: |
 | 1 | n0n | 597 |
-| 2 | the gentlemen | 297 |
+| 2 | the gentlemen | 298 |
 | 3 | bavacai | 293 |
-| 4 | qilin | 172 |
+| 4 | qilin | 178 |
 | 5 | 2027 dataleaks | 146 |
-| 6 | inc ransom | 109 |
-| 7 | rhysida | 69 |
+| 6 | inc ransom | 111 |
+| 7 | rhysida | 71 |
 | 8 | vortex | 68 |
 | 9 | brain cipher | 67 |
 | 10 | leakeddata | 54 |
@@ -37,9 +37,9 @@
 | 23 | lockbit5 | 30 |
 | 24 | safepay | 30 |
 | 25 | inception | 28 |
-| 26 | whitearmor | 26 |
-| 27 | orova | 26 |
-| 28 | emperador | 25 |
+| 26 | whitearmor | 27 |
+| 27 | emperador | 26 |
+| 28 | orova | 26 |
 | 29 | vexy | 25 |
 | 30 | hyflock | 25 |
 | 31 | interlock | 24 |
@@ -47,8 +47,8 @@
 | 33 | genesis | 23 |
 | 34 | space bears | 22 |
 | 35 | dark project | 21 |
-| 36 | ransomhouse | 20 |
-| 37 | redwire | 20 |
+| 36 | redwire | 21 |
+| 37 | ransomhouse | 20 |
 | 38 | memory hole | 20 |
 | 39 | ven0m | 19 |
 | 40 | eclipse | 18 |
@@ -88,13 +88,13 @@
 | 74 | shiba | 7 |
 | 75 | panzer | 7 |
 | 76 | osiris2026 | 7 |
-| 77 | spirals | 7 |
-| 78 | x corp | 7 |
-| 79 | the cabal | 6 |
-| 80 | handsome boy hacking club | 5 |
-| 81 | azur group | 5 |
-| 82 | syntax | 5 |
-| 83 | doommageddon | 4 |
+| 77 | the cabal | 7 |
+| 78 | spirals | 7 |
+| 79 | x corp | 7 |
+| 80 | doommageddon | 6 |
+| 81 | handsome boy hacking club | 5 |
+| 82 | azur group | 5 |
+| 83 | syntax | 5 |
 | 84 | leaknet | 4 |
 | 85 | cloak | 4 |
 | 86 | morpheus | 4 |
@@ -131,19 +131,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 3290 |
+| claimed | 3307 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 3290 |
+| Unknown | 3307 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 3290 |
+| Unknown | 3307 |
 
 ---
 
