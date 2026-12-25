@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T21:52:20.060177+00:00",
+  "last_updated": "2026-12-25T02:14:00.655470+00:00",
   "victims": [
     {
       "id": "8d6f4cfe791d015a",
@@ -72357,6 +72357,292 @@
       "source_title": "",
       "notes": "",
       "added_at": "2026-12-24T21:52:20.059926+00:00"
+    },
+    {
+      "id": "aa77301c3b94b952",
+      "group": "bavacai",
+      "victim": "bawauag",
+      "normalized_name": "bawauag",
+      "date": "2026-12-24T23:20:09.926899Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-25T02:14:00.654974+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-25T02:14:00.654974+00:00"
+    },
+    {
+      "id": "954f40dd69c1b344",
+      "group": "falcon",
+      "victim": "AAR CORP",
+      "normalized_name": "aar",
+      "date": "2026-12-25T00:19:48.675399Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-25T02:14:00.655000+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-25T02:14:00.655000+00:00"
+    },
+    {
+      "id": "155ec6649f60c7d3",
+      "group": "vexy",
+      "victim": "UniNet",
+      "normalized_name": "uninet",
+      "date": "2026-12-25T00:20:16.335938Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-25T02:14:00.655028+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-25T02:14:00.655028+00:00"
+    },
+    {
+      "id": "b39f67487ccf0797",
+      "group": "redwire",
+      "victim": "Medcare",
+      "normalized_name": "medcare",
+      "date": "2026-12-25T01:19:49.580676Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-25T02:14:00.655053+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-25T02:14:00.655053+00:00"
+    },
+    {
+      "id": "0ebe2c606af4f1c1",
+      "group": "redwire",
+      "victim": "Protective Life",
+      "normalized_name": "protective life",
+      "date": "2026-12-25T01:19:50.739877Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-25T02:14:00.655078+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-25T02:14:00.655078+00:00"
+    },
+    {
+      "id": "5b68ed09e7efc881",
+      "group": "redwire",
+      "victim": "MeUndies",
+      "normalized_name": "meundies",
+      "date": "2026-12-25T01:19:51.720047Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-25T02:14:00.655105+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-25T02:14:00.655105+00:00"
+    },
+    {
+      "id": "d4609df3fec2b72b",
+      "group": "redwire",
+      "victim": "Saia",
+      "normalized_name": "saia",
+      "date": "2026-12-25T01:19:52.805442Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-25T02:14:00.655130+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-25T02:14:00.655130+00:00"
+    },
+    {
+      "id": "3b6b5e684ae15b91",
+      "group": "redwire",
+      "victim": "Freedom Mortgage",
+      "normalized_name": "freedom mortgage",
+      "date": "2026-12-25T01:19:53.828840Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-25T02:14:00.655160+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-25T02:14:00.655160+00:00"
+    },
+    {
+      "id": "c7ca0839e80fb8aa",
+      "group": "redwire",
+      "victim": "Aster DM Healthcare",
+      "normalized_name": "aster dm healthcare",
+      "date": "2026-12-25T01:19:54.920406Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-25T02:14:00.655188+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-25T02:14:00.655188+00:00"
+    },
+    {
+      "id": "277e9d6cc89f3b83",
+      "group": "redwire",
+      "victim": "Wellthy",
+      "normalized_name": "wellthy",
+      "date": "2026-12-25T01:19:55.902883Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-25T02:14:00.655214+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-25T02:14:00.655214+00:00"
+    },
+    {
+      "id": "6d3cd1378f9a2b60",
+      "group": "redwire",
+      "victim": "Little Otter Health",
+      "normalized_name": "little otter health",
+      "date": "2026-12-25T01:19:56.901325Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-25T02:14:00.655242+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-25T02:14:00.655242+00:00"
     }
   ]
 }

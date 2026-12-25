@@ -1,11 +1,11 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-24T21:52:20.076494+00:00
+**Last updated:** 2026-12-25T02:14:00.668215+00:00
 
 ## Overview
 
-- **Total unique victims:** 3279
-- **Total recorded claims:** 3279
+- **Total unique victims:** 3290
+- **Total recorded claims:** 3290
 - **Groups represented:** 114
 
 ## Victims by Ransomware Group
@@ -14,7 +14,7 @@
 | ---: | --- | ---: |
 | 1 | n0n | 597 |
 | 2 | the gentlemen | 297 |
-| 3 | bavacai | 292 |
+| 3 | bavacai | 293 |
 | 4 | qilin | 172 |
 | 5 | 2027 dataleaks | 146 |
 | 6 | inc ransom | 109 |
@@ -40,37 +40,37 @@
 | 26 | whitearmor | 26 |
 | 27 | orova | 26 |
 | 28 | emperador | 25 |
-| 29 | hyflock | 25 |
-| 30 | interlock | 24 |
-| 31 | vexy | 24 |
+| 29 | vexy | 25 |
+| 30 | hyflock | 25 |
+| 31 | interlock | 24 |
 | 32 | climax | 24 |
 | 33 | genesis | 23 |
 | 34 | space bears | 22 |
 | 35 | dark project | 21 |
 | 36 | ransomhouse | 20 |
-| 37 | memory hole | 20 |
-| 38 | ven0m | 19 |
-| 39 | eclipse | 18 |
-| 40 | scarlettgroup | 18 |
-| 41 | nightspire | 16 |
-| 42 | curious worm | 16 |
-| 43 | sanguis | 16 |
-| 44 | global secret group | 15 |
-| 45 | iah647 | 15 |
-| 46 | payload | 14 |
-| 47 | gorgona | 14 |
-| 48 | payoutsking | 13 |
-| 49 | wallstreet | 13 |
-| 50 | byod | 13 |
-| 51 | anubis | 13 |
-| 52 | obsoft | 13 |
-| 53 | netrunner | 13 |
-| 54 | shard | 13 |
-| 55 | everstake | 12 |
-| 56 | majinahanashi | 12 |
-| 57 | redwire | 12 |
-| 58 | tempest | 12 |
-| 59 | falcon | 11 |
+| 37 | redwire | 20 |
+| 38 | memory hole | 20 |
+| 39 | ven0m | 19 |
+| 40 | eclipse | 18 |
+| 41 | scarlettgroup | 18 |
+| 42 | nightspire | 16 |
+| 43 | curious worm | 16 |
+| 44 | sanguis | 16 |
+| 45 | global secret group | 15 |
+| 46 | iah647 | 15 |
+| 47 | payload | 14 |
+| 48 | gorgona | 14 |
+| 49 | payoutsking | 13 |
+| 50 | wallstreet | 13 |
+| 51 | byod | 13 |
+| 52 | anubis | 13 |
+| 53 | obsoft | 13 |
+| 54 | netrunner | 13 |
+| 55 | shard | 13 |
+| 56 | everstake | 12 |
+| 57 | falcon | 12 |
+| 58 | majinahanashi | 12 |
+| 59 | tempest | 12 |
 | 60 | krybit | 11 |
 | 61 | endzone | 11 |
 | 62 | lamashtu | 11 |
@@ -131,19 +131,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 3279 |
+| claimed | 3290 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 3279 |
+| Unknown | 3290 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 3279 |
+| Unknown | 3290 |
 
 ---
 
