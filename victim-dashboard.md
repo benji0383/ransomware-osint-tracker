@@ -1,11 +1,11 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-26T15:07:01.650230+00:00
+**Last updated:** 2026-12-26T19:26:01.053299+00:00
 
 ## Overview
 
-- **Total unique victims:** 3385
-- **Total recorded claims:** 3385
+- **Total unique victims:** 3408
+- **Total recorded claims:** 3408
 - **Groups represented:** 118
 
 ## Victims by Ransomware Group
@@ -15,7 +15,7 @@
 | 1 | n0n | 598 |
 | 2 | the gentlemen | 309 |
 | 3 | bavacai | 293 |
-| 4 | qilin | 180 |
+| 4 | qilin | 188 |
 | 5 | 2027 dataleaks | 146 |
 | 6 | inc ransom | 112 |
 | 7 | rhysida | 72 |
@@ -24,10 +24,10 @@
 | 10 | leakeddata | 54 |
 | 11 | pixelleaks | 52 |
 | 12 | akira | 50 |
-| 13 | booba team | 49 |
-| 14 | play | 47 |
-| 15 | everest | 42 |
-| 16 | safepay | 39 |
+| 13 | safepay | 49 |
+| 14 | booba team | 49 |
+| 15 | play | 47 |
+| 16 | everest | 42 |
 | 17 | lockbit5 | 37 |
 | 18 | soul | 37 |
 | 19 | alduin | 36 |
@@ -46,9 +46,9 @@
 | 32 | climax | 25 |
 | 33 | memory hole | 25 |
 | 34 | genesis | 23 |
-| 35 | space bears | 22 |
-| 36 | dark project | 21 |
-| 37 | redwire | 21 |
+| 35 | redwire | 23 |
+| 36 | space bears | 22 |
+| 37 | dark project | 21 |
 | 38 | ransomhouse | 20 |
 | 39 | ven0m | 19 |
 | 40 | eclipse | 18 |
@@ -59,13 +59,13 @@
 | 45 | curious worm | 16 |
 | 46 | global secret group | 15 |
 | 47 | iah647 | 15 |
-| 48 | payload | 14 |
-| 49 | gorgona | 14 |
-| 50 | payoutsking | 13 |
-| 51 | wallstreet | 13 |
-| 52 | byod | 13 |
-| 53 | anubis | 13 |
-| 54 | obsoft | 13 |
+| 48 | obsoft | 15 |
+| 49 | payload | 14 |
+| 50 | gorgona | 14 |
+| 51 | payoutsking | 13 |
+| 52 | wallstreet | 13 |
+| 53 | byod | 13 |
+| 54 | anubis | 13 |
 | 55 | netrunner | 13 |
 | 56 | shard | 13 |
 | 57 | everstake | 12 |
@@ -112,22 +112,22 @@
 | 98 | beast | 2 |
 | 99 | black eris | 2 |
 | 100 | run some wares | 2 |
-| 101 | money message | 2 |
-| 102 | paradox | 2 |
-| 103 | ammit | 2 |
-| 104 | rooklocker | 2 |
-| 105 | dragonforce | 1 |
-| 106 | destello | 1 |
-| 107 | daixin | 1 |
-| 108 | crypto24 | 1 |
-| 109 | fulcrumsec | 1 |
-| 110 | secp0 | 1 |
-| 111 | eraleign (apt73) | 1 |
-| 112 | clop | 1 |
-| 113 | securotrop | 1 |
-| 114 | onslaught | 1 |
-| 115 | sub-rosa | 1 |
-| 116 | takeover | 1 |
+| 101 | takeover | 2 |
+| 102 | money message | 2 |
+| 103 | paradox | 2 |
+| 104 | ammit | 2 |
+| 105 | rooklocker | 2 |
+| 106 | dragonforce | 1 |
+| 107 | destello | 1 |
+| 108 | daixin | 1 |
+| 109 | crypto24 | 1 |
+| 110 | fulcrumsec | 1 |
+| 111 | secp0 | 1 |
+| 112 | eraleign (apt73) | 1 |
+| 113 | clop | 1 |
+| 114 | securotrop | 1 |
+| 115 | onslaught | 1 |
+| 116 | sub-rosa | 1 |
 | 117 | ivy glimmer | 1 |
 | 118 | abyss-data | 1 |
 
@@ -135,19 +135,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 3385 |
+| claimed | 3408 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 3385 |
+| Unknown | 3408 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 3385 |
+| Unknown | 3408 |
 
 ---
 

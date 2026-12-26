@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-26T15:07:01.650230+00:00",
-  "total_unique_victims": 3385,
-  "total_recorded_claims": 3385,
+  "last_updated": "2026-12-26T19:26:01.053299+00:00",
+  "total_unique_victims": 3408,
+  "total_recorded_claims": 3408,
   "total_groups": 118,
   "victims_by_group": {
     "n0n": 598,
     "the gentlemen": 309,
     "bavacai": 293,
-    "qilin": 180,
+    "qilin": 188,
     "2027 dataleaks": 146,
     "inc ransom": 112,
     "rhysida": 72,
@@ -16,10 +16,10 @@
     "leakeddata": 54,
     "pixelleaks": 52,
     "akira": 50,
+    "safepay": 49,
     "booba team": 49,
     "play": 47,
     "everest": 42,
-    "safepay": 39,
     "lockbit5": 37,
     "soul": 37,
     "alduin": 36,
@@ -38,9 +38,9 @@
     "climax": 25,
     "memory hole": 25,
     "genesis": 23,
+    "redwire": 23,
     "space bears": 22,
     "dark project": 21,
-    "redwire": 21,
     "ransomhouse": 20,
     "ven0m": 19,
     "eclipse": 18,
@@ -51,13 +51,13 @@
     "curious worm": 16,
     "global secret group": 15,
     "iah647": 15,
+    "obsoft": 15,
     "payload": 14,
     "gorgona": 14,
     "payoutsking": 13,
     "wallstreet": 13,
     "byod": 13,
     "anubis": 13,
-    "obsoft": 13,
     "netrunner": 13,
     "shard": 13,
     "everstake": 12,
@@ -104,6 +104,7 @@
     "beast": 2,
     "black eris": 2,
     "run some wares": 2,
+    "takeover": 2,
     "money message": 2,
     "paradox": 2,
     "ammit": 2,
@@ -119,17 +120,16 @@
     "securotrop": 1,
     "onslaught": 1,
     "sub-rosa": 1,
-    "takeover": 1,
     "ivy glimmer": 1,
     "abyss-data": 1
   },
   "victims_by_status": {
-    "claimed": 3385
+    "claimed": 3408
   },
   "victims_by_country": {
-    "Unknown": 3385
+    "Unknown": 3408
   },
   "victims_by_sector": {
-    "Unknown": 3385
+    "Unknown": 3408
   }
 }
