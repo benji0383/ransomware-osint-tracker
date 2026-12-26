@@ -1,11 +1,11 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-25T21:38:49.618287+00:00
+**Last updated:** 2026-12-26T01:48:40.418107+00:00
 
 ## Overview
 
-- **Total unique victims:** 3332
-- **Total recorded claims:** 3332
+- **Total unique victims:** 3333
+- **Total recorded claims:** 3333
 - **Groups represented:** 116
 
 ## Victims by Ransomware Group
@@ -42,9 +42,9 @@
 | 28 | orova | 26 |
 | 29 | vexy | 25 |
 | 30 | hyflock | 25 |
-| 31 | memory hole | 25 |
-| 32 | interlock | 24 |
-| 33 | climax | 24 |
+| 31 | climax | 25 |
+| 32 | memory hole | 25 |
+| 33 | interlock | 24 |
 | 34 | genesis | 23 |
 | 35 | space bears | 22 |
 | 36 | dark project | 21 |
@@ -133,19 +133,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 3332 |
+| claimed | 3333 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 3332 |
+| Unknown | 3333 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 3332 |
+| Unknown | 3333 |
 
 ---
 
