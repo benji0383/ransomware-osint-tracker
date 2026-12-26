@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-26T01:48:40.418107+00:00",
-  "total_unique_victims": 3333,
-  "total_recorded_claims": 3333,
+  "last_updated": "2026-12-26T08:19:42.239388+00:00",
+  "total_unique_victims": 3335,
+  "total_recorded_claims": 3335,
   "total_groups": 116,
   "victims_by_group": {
     "n0n": 598,
@@ -18,7 +18,7 @@
     "akira": 50,
     "booba team": 49,
     "play": 47,
-    "everest": 41,
+    "everest": 42,
     "soul": 37,
     "alduin": 36,
     "m3rx": 35,
@@ -45,9 +45,9 @@
     "ven0m": 19,
     "eclipse": 18,
     "scarlettgroup": 18,
+    "sanguis": 17,
     "nightspire": 16,
     "curious worm": 16,
-    "sanguis": 16,
     "global secret group": 15,
     "iah647": 15,
     "payload": 14,
@@ -122,12 +122,12 @@
     "abyss-data": 1
   },
   "victims_by_status": {
-    "claimed": 3333
+    "claimed": 3335
   },
   "victims_by_country": {
-    "Unknown": 3333
+    "Unknown": 3335
   },
   "victims_by_sector": {
-    "Unknown": 3333
+    "Unknown": 3335
   }
 }

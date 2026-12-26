@@ -1,11 +1,11 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-26T01:48:40.418107+00:00
+**Last updated:** 2026-12-26T08:19:42.239388+00:00
 
 ## Overview
 
-- **Total unique victims:** 3333
-- **Total recorded claims:** 3333
+- **Total unique victims:** 3335
+- **Total recorded claims:** 3335
 - **Groups represented:** 116
 
 ## Victims by Ransomware Group
@@ -26,7 +26,7 @@
 | 12 | akira | 50 |
 | 13 | booba team | 49 |
 | 14 | play | 47 |
-| 15 | everest | 41 |
+| 15 | everest | 42 |
 | 16 | soul | 37 |
 | 17 | alduin | 36 |
 | 18 | m3rx | 35 |
@@ -53,9 +53,9 @@
 | 39 | ven0m | 19 |
 | 40 | eclipse | 18 |
 | 41 | scarlettgroup | 18 |
-| 42 | nightspire | 16 |
-| 43 | curious worm | 16 |
-| 44 | sanguis | 16 |
+| 42 | sanguis | 17 |
+| 43 | nightspire | 16 |
+| 44 | curious worm | 16 |
 | 45 | global secret group | 15 |
 | 46 | iah647 | 15 |
 | 47 | payload | 14 |
@@ -133,19 +133,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 3333 |
+| claimed | 3335 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 3333 |
+| Unknown | 3335 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 3333 |
+| Unknown | 3335 |
 
 ---
 

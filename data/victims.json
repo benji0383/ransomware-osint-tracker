@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T01:48:40.401236+00:00",
+  "last_updated": "2026-12-26T08:19:42.226299+00:00",
   "victims": [
     {
       "id": "8d6f4cfe791d015a",
@@ -73761,6 +73761,58 @@
       "source_title": "",
       "notes": "",
       "added_at": "2026-12-26T01:48:40.401031+00:00"
+    },
+    {
+      "id": "91dbd5ff6245d769",
+      "group": "everest",
+      "victim": "Hamilton Insurance Group",
+      "normalized_name": "hamilton insurance group",
+      "date": "2026-12-26T02:20:35.911275Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-26T08:19:42.226073+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-26T08:19:42.226073+00:00"
+    },
+    {
+      "id": "6ac7d6c024728722",
+      "group": "sanguis",
+      "victim": "ROLAND BERGER",
+      "normalized_name": "roland berger",
+      "date": "2026-12-26T08:19:27.103305Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-26T08:19:42.226096+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-26T08:19:42.226096+00:00"
     }
   ]
 }
