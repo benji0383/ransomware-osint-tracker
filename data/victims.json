@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T22:57:24.457699+00:00",
+  "last_updated": "2026-12-27T02:25:00.041053+00:00",
   "victims": [
     {
       "id": "8d6f4cfe791d015a",
@@ -76621,6 +76621,84 @@
       "source_title": "",
       "notes": "",
       "added_at": "2026-12-26T22:57:24.457436+00:00"
+    },
+    {
+      "id": "bdcab4a587284ba8",
+      "group": "payload",
+      "victim": "Lahntechnik GmbH",
+      "normalized_name": "lahntechnik gmbh",
+      "date": "2026-12-26T23:23:06.686951Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-27T02:25:00.040724+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-27T02:25:00.040724+00:00"
+    },
+    {
+      "id": "c6840b7961d49895",
+      "group": "payload",
+      "victim": "RKM-Arens Anlagenbau GmbH + Uhlig Wel-Cor GmbH",
+      "normalized_name": "rkmarens anlagenbau gmbh uhlig welcor gmbh",
+      "date": "2026-12-26T23:23:07.730971Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-27T02:25:00.040766+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-27T02:25:00.040766+00:00"
+    },
+    {
+      "id": "65a5789bd03e6f2e",
+      "group": "payload",
+      "victim": "FIBONA GmbH",
+      "normalized_name": "fibona gmbh",
+      "date": "2026-12-26T23:23:08.743216Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-27T02:25:00.040809+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-27T02:25:00.040809+00:00"
     }
   ]
 }

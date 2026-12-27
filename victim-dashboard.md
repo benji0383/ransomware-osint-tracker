@@ -1,11 +1,11 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-26T22:57:24.498653+00:00
+**Last updated:** 2026-12-27T02:25:00.068031+00:00
 
 ## Overview
 
-- **Total unique victims:** 3443
-- **Total recorded claims:** 3443
+- **Total unique victims:** 3446
+- **Total recorded claims:** 3446
 - **Groups represented:** 124
 
 ## Victims by Ransomware Group
@@ -53,14 +53,14 @@
 | 39 | ven0m | 19 |
 | 40 | eclipse | 18 |
 | 41 | scarlettgroup | 18 |
-| 42 | silentvault | 17 |
-| 43 | sanguis | 17 |
-| 44 | nightspire | 16 |
-| 45 | obsoft | 16 |
-| 46 | curious worm | 16 |
-| 47 | global secret group | 15 |
-| 48 | iah647 | 15 |
-| 49 | payload | 14 |
+| 42 | payload | 17 |
+| 43 | silentvault | 17 |
+| 44 | sanguis | 17 |
+| 45 | nightspire | 16 |
+| 46 | obsoft | 16 |
+| 47 | curious worm | 16 |
+| 48 | global secret group | 15 |
+| 49 | iah647 | 15 |
 | 50 | gorgona | 14 |
 | 51 | payoutsking | 13 |
 | 52 | wallstreet | 13 |
@@ -141,19 +141,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 3443 |
+| claimed | 3446 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 3443 |
+| Unknown | 3446 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 3443 |
+| Unknown | 3446 |
 
 ---
 

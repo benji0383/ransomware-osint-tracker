@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-26T22:57:24.498653+00:00",
-  "total_unique_victims": 3443,
-  "total_recorded_claims": 3443,
+  "last_updated": "2026-12-27T02:25:00.068031+00:00",
+  "total_unique_victims": 3446,
+  "total_recorded_claims": 3446,
   "total_groups": 124,
   "victims_by_group": {
     "n0n": 598,
@@ -45,6 +45,7 @@
     "ven0m": 19,
     "eclipse": 18,
     "scarlettgroup": 18,
+    "payload": 17,
     "silentvault": 17,
     "sanguis": 17,
     "nightspire": 16,
@@ -52,7 +53,6 @@
     "curious worm": 16,
     "global secret group": 15,
     "iah647": 15,
-    "payload": 14,
     "gorgona": 14,
     "payoutsking": 13,
     "wallstreet": 13,
@@ -130,12 +130,12 @@
     "samurai": 1
   },
   "victims_by_status": {
-    "claimed": 3443
+    "claimed": 3446
   },
   "victims_by_country": {
-    "Unknown": 3443
+    "Unknown": 3446
   },
   "victims_by_sector": {
-    "Unknown": 3443
+    "Unknown": 3446
   }
 }
