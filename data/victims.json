@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T20:56:59.932119+00:00",
+  "last_updated": "2026-12-28T00:51:27.769431+00:00",
   "victims": [
     {
       "id": "8d6f4cfe791d015a",
@@ -77141,6 +77141,136 @@
       "source_title": "",
       "notes": "",
       "added_at": "2026-12-27T20:56:59.931911+00:00"
+    },
+    {
+      "id": "7827ded1806303c6",
+      "group": "the gentlemen",
+      "victim": "AGB Ingeniería",
+      "normalized_name": "agb ingeniería",
+      "date": "2026-12-28T00:25:26.839316Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-28T00:51:27.768983+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-28T00:51:27.768983+00:00"
+    },
+    {
+      "id": "4606b522d329d7b5",
+      "group": "the gentlemen",
+      "victim": "Apunto Reformas",
+      "normalized_name": "apunto reformas",
+      "date": "2026-12-28T00:25:27.949877Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-28T00:51:27.769023+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-28T00:51:27.769023+00:00"
+    },
+    {
+      "id": "ac3e639214df5368",
+      "group": "the gentlemen",
+      "victim": "Abaco Systems",
+      "normalized_name": "abaco systems",
+      "date": "2026-12-28T00:25:28.975812Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-28T00:51:27.769062+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-28T00:51:27.769062+00:00"
+    },
+    {
+      "id": "ec57d952e6ec9195",
+      "group": "the gentlemen",
+      "victim": "Sagrada Família",
+      "normalized_name": "sagrada família",
+      "date": "2026-12-28T00:36:30.517652Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-28T00:51:27.769102+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-28T00:51:27.769102+00:00"
+    },
+    {
+      "id": "8d1294025080a415",
+      "group": "the gentlemen",
+      "victim": "Teadit North America",
+      "normalized_name": "teadit north america",
+      "date": "2026-12-28T00:36:31.554018Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-28T00:51:27.769143+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-28T00:51:27.769143+00:00"
     }
   ]
 }

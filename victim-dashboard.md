@@ -1,11 +1,11 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-27T20:56:59.945800+00:00
+**Last updated:** 2026-12-28T00:51:27.786960+00:00
 
 ## Overview
 
-- **Total unique victims:** 3463
-- **Total recorded claims:** 3463
+- **Total unique victims:** 3468
+- **Total recorded claims:** 3468
 - **Groups represented:** 125
 
 ## Victims by Ransomware Group
@@ -13,7 +13,7 @@
 | Rank | Ransomware Group | Victims |
 | ---: | --- | ---: |
 | 1 | n0n | 598 |
-| 2 | the gentlemen | 309 |
+| 2 | the gentlemen | 314 |
 | 3 | bavacai | 293 |
 | 4 | qilin | 190 |
 | 5 | 2027 dataleaks | 146 |
@@ -142,19 +142,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 3463 |
+| claimed | 3468 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 3463 |
+| Unknown | 3468 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 3463 |
+| Unknown | 3468 |
 
 ---
 
