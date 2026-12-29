@@ -1,16 +1,16 @@
 {
-  "last_updated": "2026-12-29T17:34:40.116586+00:00",
-  "total_unique_victims": 3564,
-  "total_recorded_claims": 3564,
+  "last_updated": "2026-12-29T22:51:43.932074+00:00",
+  "total_unique_victims": 3573,
+  "total_recorded_claims": 3573,
   "total_groups": 127,
   "victims_by_group": {
     "n0n": 626,
     "the gentlemen": 322,
     "bavacai": 294,
-    "qilin": 194,
+    "qilin": 196,
     "2027 dataleaks": 146,
     "inc ransom": 113,
-    "rhysida": 76,
+    "rhysida": 78,
     "brain cipher": 68,
     "vortex": 68,
     "booba team": 55,
@@ -22,8 +22,8 @@
     "everest": 42,
     "lockbit5": 37,
     "soul": 37,
+    "m3rx": 37,
     "alduin": 37,
-    "m3rx": 36,
     "aurora": 34,
     "metaencryptor": 33,
     "pear": 32,
@@ -39,18 +39,18 @@
     "climax": 25,
     "memory hole": 25,
     "genesis": 23,
+    "dark project": 23,
     "wasp": 23,
     "payload": 22,
     "space bears": 22,
-    "dark project": 21,
     "ransomhouse": 20,
     "ven0m": 19,
     "eclipse": 18,
     "scarlettgroup": 18,
     "sanguis": 18,
+    "obsoft": 17,
     "silentvault": 17,
     "nightspire": 16,
-    "obsoft": 16,
     "curious worm": 16,
     "global secret group": 15,
     "iah647": 15,
@@ -91,11 +91,11 @@
     "doommageddon": 6,
     "syntax": 6,
     "handsome boy hacking club": 5,
+    "insomnia": 5,
     "azur group": 5,
     "leaknet": 4,
     "cloak": 4,
     "morpheus": 4,
-    "insomnia": 4,
     "black nevas": 4,
     "kn0tt": 4,
     "nitrogen": 4,
@@ -133,12 +133,12 @@
     "samurai": 1
   },
   "victims_by_status": {
-    "claimed": 3564
+    "claimed": 3573
   },
   "victims_by_country": {
-    "Unknown": 3564
+    "Unknown": 3573
   },
   "victims_by_sector": {
-    "Unknown": 3564
+    "Unknown": 3573
   }
 }

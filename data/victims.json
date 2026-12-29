@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T17:34:40.102546+00:00",
+  "last_updated": "2026-12-29T22:51:43.917574+00:00",
   "victims": [
     {
       "id": "8d6f4cfe791d015a",
@@ -79767,6 +79767,240 @@
       "source_title": "",
       "notes": "",
       "added_at": "2026-12-29T17:34:40.102376+00:00"
+    },
+    {
+      "id": "08b32c8b07c79fe2",
+      "group": "qilin",
+      "victim": "KENSTONE",
+      "normalized_name": "kenstone",
+      "date": "2026-12-29T18:20:07.380011Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-29T22:51:43.917059+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-29T22:51:43.917059+00:00"
+    },
+    {
+      "id": "e91940dd31f8028d",
+      "group": "rhysida",
+      "victim": "Quinault Indian Nation",
+      "normalized_name": "quinault indian nation",
+      "date": "2026-12-29T18:20:10.700458Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-29T22:51:43.917087+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-29T22:51:43.917087+00:00"
+    },
+    {
+      "id": "c1dae1e7a32a6130",
+      "group": "obsoft",
+      "victim": "Company #11www.**b*.com",
+      "normalized_name": "company 11wwwbcom",
+      "date": "2026-12-29T20:16:07.539661Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-29T22:51:43.917119+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-29T22:51:43.917119+00:00"
+    },
+    {
+      "id": "813871aaab36ecc5",
+      "group": "qilin",
+      "victim": "Vertex",
+      "normalized_name": "vertex",
+      "date": "2026-12-29T21:15:48.562476Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-29T22:51:43.917151+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-29T22:51:43.917151+00:00"
+    },
+    {
+      "id": "37f55e51708c3be3",
+      "group": "rhysida",
+      "victim": "Greater Miami Convention & Visitors Bureau",
+      "normalized_name": "greater miami convention visitors bureau",
+      "date": "2026-12-29T21:15:51.514313Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-29T22:51:43.917181+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-29T22:51:43.917181+00:00"
+    },
+    {
+      "id": "c8b06356ceb07ded",
+      "group": "dark project",
+      "victim": "Dorsey Trailer",
+      "normalized_name": "dorsey trailer",
+      "date": "2026-12-29T22:15:44.973926Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-29T22:51:43.917213+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-29T22:51:43.917213+00:00"
+    },
+    {
+      "id": "cd183d496b722344",
+      "group": "dark project",
+      "victim": "Howard McCray",
+      "normalized_name": "howard mccray",
+      "date": "2026-12-29T22:15:46.070890Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-29T22:51:43.917241+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-29T22:51:43.917241+00:00"
+    },
+    {
+      "id": "981f9273e165dcf4",
+      "group": "insomnia",
+      "victim": "Oliva & Associates CPAs",
+      "normalized_name": "oliva associates cpas",
+      "date": "2026-12-29T22:15:50.151735Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-29T22:51:43.917278+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-29T22:51:43.917278+00:00"
+    },
+    {
+      "id": "3653cb64395ba133",
+      "group": "m3rx",
+      "victim": "blendresorts.com",
+      "normalized_name": "blendresortscom",
+      "date": "2026-12-29T22:16:08.413764Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-29T22:51:43.917315+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-29T22:51:43.917315+00:00"
     }
   ]
 }

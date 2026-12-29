@@ -1,11 +1,11 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-29T17:34:40.116586+00:00
+**Last updated:** 2026-12-29T22:51:43.932074+00:00
 
 ## Overview
 
-- **Total unique victims:** 3564
-- **Total recorded claims:** 3564
+- **Total unique victims:** 3573
+- **Total recorded claims:** 3573
 - **Groups represented:** 127
 
 ## Victims by Ransomware Group
@@ -15,10 +15,10 @@
 | 1 | n0n | 626 |
 | 2 | the gentlemen | 322 |
 | 3 | bavacai | 294 |
-| 4 | qilin | 194 |
+| 4 | qilin | 196 |
 | 5 | 2027 dataleaks | 146 |
 | 6 | inc ransom | 113 |
-| 7 | rhysida | 76 |
+| 7 | rhysida | 78 |
 | 8 | brain cipher | 68 |
 | 9 | vortex | 68 |
 | 10 | booba team | 55 |
@@ -30,8 +30,8 @@
 | 16 | everest | 42 |
 | 17 | lockbit5 | 37 |
 | 18 | soul | 37 |
-| 19 | alduin | 37 |
-| 20 | m3rx | 36 |
+| 19 | m3rx | 37 |
+| 20 | alduin | 37 |
 | 21 | aurora | 34 |
 | 22 | metaencryptor | 33 |
 | 23 | pear | 32 |
@@ -47,18 +47,18 @@
 | 33 | climax | 25 |
 | 34 | memory hole | 25 |
 | 35 | genesis | 23 |
-| 36 | wasp | 23 |
-| 37 | payload | 22 |
-| 38 | space bears | 22 |
-| 39 | dark project | 21 |
+| 36 | dark project | 23 |
+| 37 | wasp | 23 |
+| 38 | payload | 22 |
+| 39 | space bears | 22 |
 | 40 | ransomhouse | 20 |
 | 41 | ven0m | 19 |
 | 42 | eclipse | 18 |
 | 43 | scarlettgroup | 18 |
 | 44 | sanguis | 18 |
-| 45 | silentvault | 17 |
-| 46 | nightspire | 16 |
-| 47 | obsoft | 16 |
+| 45 | obsoft | 17 |
+| 46 | silentvault | 17 |
+| 47 | nightspire | 16 |
 | 48 | curious worm | 16 |
 | 49 | global secret group | 15 |
 | 50 | iah647 | 15 |
@@ -99,11 +99,11 @@
 | 85 | doommageddon | 6 |
 | 86 | syntax | 6 |
 | 87 | handsome boy hacking club | 5 |
-| 88 | azur group | 5 |
-| 89 | leaknet | 4 |
-| 90 | cloak | 4 |
-| 91 | morpheus | 4 |
-| 92 | insomnia | 4 |
+| 88 | insomnia | 5 |
+| 89 | azur group | 5 |
+| 90 | leaknet | 4 |
+| 91 | cloak | 4 |
+| 92 | morpheus | 4 |
 | 93 | black nevas | 4 |
 | 94 | kn0tt | 4 |
 | 95 | nitrogen | 4 |
@@ -144,19 +144,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 3564 |
+| claimed | 3573 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 3564 |
+| Unknown | 3573 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 3564 |
+| Unknown | 3573 |
 
 ---
 
