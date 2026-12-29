@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-29T02:05:56.050058+00:00",
-  "total_unique_victims": 3533,
-  "total_recorded_claims": 3533,
+  "last_updated": "2026-12-29T09:39:02.348315+00:00",
+  "total_unique_victims": 3549,
+  "total_recorded_claims": 3549,
   "total_groups": 127,
   "victims_by_group": {
-    "n0n": 613,
+    "n0n": 625,
     "the gentlemen": 322,
     "bavacai": 294,
     "qilin": 191,
@@ -30,8 +30,8 @@
     "aoqin leaks": 32,
     "whitearmor": 29,
     "interlock": 28,
+    "emperador": 28,
     "inception": 28,
-    "emperador": 27,
     "hyflock": 27,
     "redwire": 27,
     "orova": 26,
@@ -39,10 +39,10 @@
     "climax": 25,
     "memory hole": 25,
     "genesis": 23,
+    "wasp": 23,
     "payload": 22,
     "space bears": 22,
     "dark project": 21,
-    "wasp": 21,
     "ransomhouse": 20,
     "ven0m": 19,
     "eclipse": 18,
@@ -54,12 +54,12 @@
     "curious worm": 16,
     "global secret group": 15,
     "iah647": 15,
+    "falcon": 14,
     "gorgona": 14,
     "payoutsking": 13,
     "wallstreet": 13,
     "everstake": 13,
     "byod": 13,
-    "falcon": 13,
     "anubis": 13,
     "netrunner": 13,
     "shard": 13,
@@ -133,12 +133,12 @@
     "samurai": 1
   },
   "victims_by_status": {
-    "claimed": 3533
+    "claimed": 3549
   },
   "victims_by_country": {
-    "Unknown": 3533
+    "Unknown": 3549
   },
   "victims_by_sector": {
-    "Unknown": 3533
+    "Unknown": 3549
   }
 }

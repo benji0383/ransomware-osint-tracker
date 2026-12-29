@@ -1,18 +1,18 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-29T02:05:56.050058+00:00
+**Last updated:** 2026-12-29T09:39:02.348315+00:00
 
 ## Overview
 
-- **Total unique victims:** 3533
-- **Total recorded claims:** 3533
+- **Total unique victims:** 3549
+- **Total recorded claims:** 3549
 - **Groups represented:** 127
 
 ## Victims by Ransomware Group
 
 | Rank | Ransomware Group | Victims |
 | ---: | --- | ---: |
-| 1 | n0n | 613 |
+| 1 | n0n | 625 |
 | 2 | the gentlemen | 322 |
 | 3 | bavacai | 294 |
 | 4 | qilin | 191 |
@@ -38,8 +38,8 @@
 | 24 | aoqin leaks | 32 |
 | 25 | whitearmor | 29 |
 | 26 | interlock | 28 |
-| 27 | inception | 28 |
-| 28 | emperador | 27 |
+| 27 | emperador | 28 |
+| 28 | inception | 28 |
 | 29 | hyflock | 27 |
 | 30 | redwire | 27 |
 | 31 | orova | 26 |
@@ -47,10 +47,10 @@
 | 33 | climax | 25 |
 | 34 | memory hole | 25 |
 | 35 | genesis | 23 |
-| 36 | payload | 22 |
-| 37 | space bears | 22 |
-| 38 | dark project | 21 |
-| 39 | wasp | 21 |
+| 36 | wasp | 23 |
+| 37 | payload | 22 |
+| 38 | space bears | 22 |
+| 39 | dark project | 21 |
 | 40 | ransomhouse | 20 |
 | 41 | ven0m | 19 |
 | 42 | eclipse | 18 |
@@ -62,12 +62,12 @@
 | 48 | curious worm | 16 |
 | 49 | global secret group | 15 |
 | 50 | iah647 | 15 |
-| 51 | gorgona | 14 |
-| 52 | payoutsking | 13 |
-| 53 | wallstreet | 13 |
-| 54 | everstake | 13 |
-| 55 | byod | 13 |
-| 56 | falcon | 13 |
+| 51 | falcon | 14 |
+| 52 | gorgona | 14 |
+| 53 | payoutsking | 13 |
+| 54 | wallstreet | 13 |
+| 55 | everstake | 13 |
+| 56 | byod | 13 |
 | 57 | anubis | 13 |
 | 58 | netrunner | 13 |
 | 59 | shard | 13 |
@@ -144,19 +144,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 3533 |
+| claimed | 3549 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 3533 |
+| Unknown | 3549 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 3533 |
+| Unknown | 3549 |
 
 ---
 
