@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T18:28:39.649382+00:00",
+  "last_updated": "2026-12-30T23:56:47.335298+00:00",
   "victims": [
     {
       "id": "8d6f4cfe791d015a",
@@ -80833,6 +80833,162 @@
       "source_title": "",
       "notes": "",
       "added_at": "2026-12-30T18:28:39.649157+00:00"
+    },
+    {
+      "id": "90336aae141984f5",
+      "group": "rhysida",
+      "victim": "US Conec",
+      "normalized_name": "us conec",
+      "date": "2026-12-30T20:15:39.355835Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-30T23:56:47.334872+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-30T23:56:47.334872+00:00"
+    },
+    {
+      "id": "09591307fca59573",
+      "group": "brain cipher",
+      "victim": "arnamarketing.com",
+      "normalized_name": "arnamarketingcom",
+      "date": "2026-12-30T21:15:08.090787Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-30T23:56:47.334904+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-30T23:56:47.334904+00:00"
+    },
+    {
+      "id": "68bd06430e766f03",
+      "group": "cuckleaks",
+      "victim": "Sotheby's",
+      "normalized_name": "sothebys",
+      "date": "2026-12-30T23:15:06.531544Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-30T23:56:47.334936+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-30T23:56:47.334936+00:00"
+    },
+    {
+      "id": "1996f1f304fb85fd",
+      "group": "cuckleaks",
+      "victim": "Openly",
+      "normalized_name": "openly",
+      "date": "2026-12-30T23:15:07.625003Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-30T23:56:47.334965+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-30T23:56:47.334965+00:00"
+    },
+    {
+      "id": "997fd085c4af7a76",
+      "group": "nullset",
+      "victim": "N.A.B Accounting and Tax Services Texas USA",
+      "normalized_name": "nab accounting and tax services texas usa",
+      "date": "2026-12-30T23:15:34.343078Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-30T23:56:47.335000+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-30T23:56:47.335000+00:00"
+    },
+    {
+      "id": "aead4cbbe0e8a6aa",
+      "group": "nullset",
+      "victim": "Origin Cranes Group Pty Ltd (Australia)",
+      "normalized_name": "origin cranes group pty ltd australia",
+      "date": "2026-12-30T23:15:35.469935Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-30T23:56:47.335040+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-30T23:56:47.335040+00:00"
     }
   ]
 }

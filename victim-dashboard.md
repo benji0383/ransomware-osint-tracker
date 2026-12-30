@@ -1,12 +1,12 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-30T18:28:39.667480+00:00
+**Last updated:** 2026-12-30T23:56:47.360164+00:00
 
 ## Overview
 
-- **Total unique victims:** 3605
-- **Total recorded claims:** 3605
-- **Groups represented:** 129
+- **Total unique victims:** 3611
+- **Total recorded claims:** 3611
+- **Groups represented:** 131
 
 ## Victims by Ransomware Group
 
@@ -18,8 +18,8 @@
 | 4 | qilin | 201 |
 | 5 | 2027 dataleaks | 148 |
 | 6 | inc ransom | 113 |
-| 7 | rhysida | 79 |
-| 8 | brain cipher | 68 |
+| 7 | rhysida | 80 |
+| 8 | brain cipher | 69 |
 | 9 | vortex | 68 |
 | 10 | booba team | 55 |
 | 11 | leakeddata | 54 |
@@ -126,39 +126,41 @@
 | 112 | ammit | 2 |
 | 113 | rooklocker | 2 |
 | 114 | atlas | 2 |
-| 115 | dragonforce | 1 |
-| 116 | destello | 1 |
-| 117 | daixin | 1 |
-| 118 | crypto24 | 1 |
-| 119 | fulcrumsec | 1 |
-| 120 | secp0 | 1 |
-| 121 | eraleign (apt73) | 1 |
-| 122 | clop | 1 |
-| 123 | securotrop | 1 |
-| 124 | onslaught | 1 |
-| 125 | sub-rosa | 1 |
-| 126 | ivy glimmer | 1 |
-| 127 | abyss-data | 1 |
-| 128 | rx00rx | 1 |
-| 129 | samurai | 1 |
+| 115 | cuckleaks | 2 |
+| 116 | nullset | 2 |
+| 117 | dragonforce | 1 |
+| 118 | destello | 1 |
+| 119 | daixin | 1 |
+| 120 | crypto24 | 1 |
+| 121 | fulcrumsec | 1 |
+| 122 | secp0 | 1 |
+| 123 | eraleign (apt73) | 1 |
+| 124 | clop | 1 |
+| 125 | securotrop | 1 |
+| 126 | onslaught | 1 |
+| 127 | sub-rosa | 1 |
+| 128 | ivy glimmer | 1 |
+| 129 | abyss-data | 1 |
+| 130 | rx00rx | 1 |
+| 131 | samurai | 1 |
 
 ## Victims by Status
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 3605 |
+| claimed | 3611 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 3605 |
+| Unknown | 3611 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 3605 |
+| Unknown | 3611 |
 
 ---
 
