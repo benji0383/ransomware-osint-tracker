@@ -1,11 +1,11 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-31T05:54:24.018122+00:00
+**Last updated:** 2026-12-31T14:02:02.629266+00:00
 
 ## Overview
 
-- **Total unique victims:** 3618
-- **Total recorded claims:** 3618
+- **Total unique victims:** 3621
+- **Total recorded claims:** 3621
 - **Groups represented:** 131
 
 ## Victims by Ransomware Group
@@ -19,7 +19,7 @@
 | 5 | 2027 dataleaks | 148 |
 | 6 | inc ransom | 113 |
 | 7 | rhysida | 80 |
-| 8 | brain cipher | 69 |
+| 8 | brain cipher | 70 |
 | 9 | vortex | 68 |
 | 10 | booba team | 55 |
 | 11 | leakeddata | 54 |
@@ -29,8 +29,8 @@
 | 15 | safepay | 49 |
 | 16 | everest | 44 |
 | 17 | lockbit5 | 38 |
-| 18 | soul | 37 |
-| 19 | m3rx | 37 |
+| 18 | m3rx | 38 |
+| 19 | soul | 37 |
 | 20 | alduin | 37 |
 | 21 | aurora | 34 |
 | 22 | metaencryptor | 33 |
@@ -89,12 +89,12 @@
 | 75 | osiris2026 | 9 |
 | 76 | kotik | 9 |
 | 77 | shiba | 8 |
-| 78 | h4x0r laab | 8 |
-| 79 | mimori | 8 |
-| 80 | direwolf | 7 |
-| 81 | panzer | 7 |
-| 82 | the cabal | 7 |
-| 83 | spirals | 7 |
+| 78 | spirals | 8 |
+| 79 | h4x0r laab | 8 |
+| 80 | mimori | 8 |
+| 81 | direwolf | 7 |
+| 82 | panzer | 7 |
+| 83 | the cabal | 7 |
 | 84 | x corp | 7 |
 | 85 | vantacore | 7 |
 | 86 | doommageddon | 6 |
@@ -148,19 +148,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 3618 |
+| claimed | 3621 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 3618 |
+| Unknown | 3621 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 3618 |
+| Unknown | 3621 |
 
 ---
 

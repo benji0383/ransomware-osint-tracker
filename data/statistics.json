@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-31T05:54:24.018122+00:00",
-  "total_unique_victims": 3618,
-  "total_recorded_claims": 3618,
+  "last_updated": "2026-12-31T14:02:02.629266+00:00",
+  "total_unique_victims": 3621,
+  "total_recorded_claims": 3621,
   "total_groups": 131,
   "victims_by_group": {
     "n0n": 631,
@@ -11,7 +11,7 @@
     "2027 dataleaks": 148,
     "inc ransom": 113,
     "rhysida": 80,
-    "brain cipher": 69,
+    "brain cipher": 70,
     "vortex": 68,
     "booba team": 55,
     "leakeddata": 54,
@@ -21,8 +21,8 @@
     "safepay": 49,
     "everest": 44,
     "lockbit5": 38,
+    "m3rx": 38,
     "soul": 37,
-    "m3rx": 37,
     "alduin": 37,
     "aurora": 34,
     "metaencryptor": 33,
@@ -81,12 +81,12 @@
     "osiris2026": 9,
     "kotik": 9,
     "shiba": 8,
+    "spirals": 8,
     "h4x0r laab": 8,
     "mimori": 8,
     "direwolf": 7,
     "panzer": 7,
     "the cabal": 7,
-    "spirals": 7,
     "x corp": 7,
     "vantacore": 7,
     "doommageddon": 6,
@@ -137,12 +137,12 @@
     "samurai": 1
   },
   "victims_by_status": {
-    "claimed": 3618
+    "claimed": 3621
   },
   "victims_by_country": {
-    "Unknown": 3618
+    "Unknown": 3621
   },
   "victims_by_sector": {
-    "Unknown": 3618
+    "Unknown": 3621
   }
 }

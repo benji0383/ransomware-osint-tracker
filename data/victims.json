@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T05:54:24.007346+00:00",
+  "last_updated": "2026-12-31T14:02:02.604539+00:00",
   "victims": [
     {
       "id": "8d6f4cfe791d015a",
@@ -81171,6 +81171,84 @@
       "source_title": "",
       "notes": "",
       "added_at": "2026-12-31T05:54:24.007130+00:00"
+    },
+    {
+      "id": "bc62360a7ed46f4a",
+      "group": "brain cipher",
+      "victim": "tdk.com",
+      "normalized_name": "tdkcom",
+      "date": "2026-12-31T09:15:03.887125Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-31T14:02:02.604090+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-31T14:02:02.604090+00:00"
+    },
+    {
+      "id": "af29e77c5ff0ef72",
+      "group": "m3rx",
+      "victim": "profileproducts.com.au",
+      "normalized_name": "profileproductscomau",
+      "date": "2026-12-31T13:16:03.736181Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-31T14:02:02.604155+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-31T14:02:02.604155+00:00"
+    },
+    {
+      "id": "72001750927f909c",
+      "group": "spirals",
+      "victim": "WorkWell",
+      "normalized_name": "workwell",
+      "date": "2026-12-31T13:16:10.486675Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-31T14:02:02.604219+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-31T14:02:02.604219+00:00"
     }
   ]
 }
