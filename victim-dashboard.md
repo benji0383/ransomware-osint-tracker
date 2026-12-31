@@ -1,11 +1,11 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-30T23:56:47.360164+00:00
+**Last updated:** 2026-12-31T05:54:24.018122+00:00
 
 ## Overview
 
-- **Total unique victims:** 3611
-- **Total recorded claims:** 3611
+- **Total unique victims:** 3618
+- **Total recorded claims:** 3618
 - **Groups represented:** 131
 
 ## Victims by Ransomware Group
@@ -27,7 +27,7 @@
 | 13 | pixelleaks | 52 |
 | 14 | akira | 50 |
 | 15 | safepay | 49 |
-| 16 | everest | 42 |
+| 16 | everest | 44 |
 | 17 | lockbit5 | 38 |
 | 18 | soul | 37 |
 | 19 | m3rx | 37 |
@@ -46,10 +46,10 @@
 | 32 | climax | 26 |
 | 33 | vexy | 25 |
 | 34 | memory hole | 25 |
-| 35 | wasp | 24 |
-| 36 | genesis | 23 |
-| 37 | dark project | 23 |
-| 38 | payload | 22 |
+| 35 | wasp | 25 |
+| 36 | payload | 24 |
+| 37 | genesis | 23 |
+| 38 | dark project | 23 |
 | 39 | space bears | 22 |
 | 40 | ransomhouse | 20 |
 | 41 | ven0m | 19 |
@@ -116,29 +116,29 @@
 | 102 | ailock | 3 |
 | 103 | exfs team | 3 |
 | 104 | kodot | 3 |
-| 105 | redact | 2 |
-| 106 | beast | 2 |
-| 107 | black eris | 2 |
-| 108 | run some wares | 2 |
-| 109 | takeover | 2 |
-| 110 | money message | 2 |
-| 111 | paradox | 2 |
-| 112 | ammit | 2 |
-| 113 | rooklocker | 2 |
-| 114 | atlas | 2 |
-| 115 | cuckleaks | 2 |
-| 116 | nullset | 2 |
-| 117 | dragonforce | 1 |
-| 118 | destello | 1 |
-| 119 | daixin | 1 |
-| 120 | crypto24 | 1 |
-| 121 | fulcrumsec | 1 |
-| 122 | secp0 | 1 |
-| 123 | eraleign (apt73) | 1 |
-| 124 | clop | 1 |
-| 125 | securotrop | 1 |
-| 126 | onslaught | 1 |
-| 127 | sub-rosa | 1 |
+| 105 | nullset | 3 |
+| 106 | redact | 2 |
+| 107 | beast | 2 |
+| 108 | black eris | 2 |
+| 109 | sub-rosa | 2 |
+| 110 | run some wares | 2 |
+| 111 | takeover | 2 |
+| 112 | money message | 2 |
+| 113 | paradox | 2 |
+| 114 | ammit | 2 |
+| 115 | rooklocker | 2 |
+| 116 | atlas | 2 |
+| 117 | cuckleaks | 2 |
+| 118 | dragonforce | 1 |
+| 119 | destello | 1 |
+| 120 | daixin | 1 |
+| 121 | crypto24 | 1 |
+| 122 | fulcrumsec | 1 |
+| 123 | secp0 | 1 |
+| 124 | eraleign (apt73) | 1 |
+| 125 | clop | 1 |
+| 126 | securotrop | 1 |
+| 127 | onslaught | 1 |
 | 128 | ivy glimmer | 1 |
 | 129 | abyss-data | 1 |
 | 130 | rx00rx | 1 |
@@ -148,19 +148,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 3611 |
+| claimed | 3618 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 3611 |
+| Unknown | 3618 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 3611 |
+| Unknown | 3618 |
 
 ---
 

@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-30T23:56:47.360164+00:00",
-  "total_unique_victims": 3611,
-  "total_recorded_claims": 3611,
+  "last_updated": "2026-12-31T05:54:24.018122+00:00",
+  "total_unique_victims": 3618,
+  "total_recorded_claims": 3618,
   "total_groups": 131,
   "victims_by_group": {
     "n0n": 631,
@@ -19,7 +19,7 @@
     "pixelleaks": 52,
     "akira": 50,
     "safepay": 49,
-    "everest": 42,
+    "everest": 44,
     "lockbit5": 38,
     "soul": 37,
     "m3rx": 37,
@@ -38,10 +38,10 @@
     "climax": 26,
     "vexy": 25,
     "memory hole": 25,
-    "wasp": 24,
+    "wasp": 25,
+    "payload": 24,
     "genesis": 23,
     "dark project": 23,
-    "payload": 22,
     "space bears": 22,
     "ransomhouse": 20,
     "ven0m": 19,
@@ -108,9 +108,11 @@
     "ailock": 3,
     "exfs team": 3,
     "kodot": 3,
+    "nullset": 3,
     "redact": 2,
     "beast": 2,
     "black eris": 2,
+    "sub-rosa": 2,
     "run some wares": 2,
     "takeover": 2,
     "money message": 2,
@@ -119,7 +121,6 @@
     "rooklocker": 2,
     "atlas": 2,
     "cuckleaks": 2,
-    "nullset": 2,
     "dragonforce": 1,
     "destello": 1,
     "daixin": 1,
@@ -130,19 +131,18 @@
     "clop": 1,
     "securotrop": 1,
     "onslaught": 1,
-    "sub-rosa": 1,
     "ivy glimmer": 1,
     "abyss-data": 1,
     "rx00rx": 1,
     "samurai": 1
   },
   "victims_by_status": {
-    "claimed": 3611
+    "claimed": 3618
   },
   "victims_by_country": {
-    "Unknown": 3611
+    "Unknown": 3618
   },
   "victims_by_sector": {
-    "Unknown": 3611
+    "Unknown": 3618
   }
 }
