@@ -1,12 +1,12 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-31T14:02:02.629266+00:00
+**Last updated:** 2026-12-31T20:55:57.269178+00:00
 
 ## Overview
 
-- **Total unique victims:** 3621
-- **Total recorded claims:** 3621
-- **Groups represented:** 131
+- **Total unique victims:** 3625
+- **Total recorded claims:** 3625
+- **Groups represented:** 132
 
 ## Victims by Ransomware Group
 
@@ -36,7 +36,7 @@
 | 22 | metaencryptor | 33 |
 | 23 | pear | 32 |
 | 24 | aoqin leaks | 32 |
-| 25 | whitearmor | 29 |
+| 25 | whitearmor | 30 |
 | 26 | interlock | 28 |
 | 27 | emperador | 28 |
 | 28 | inception | 28 |
@@ -109,13 +109,13 @@
 | 95 | kn0tt | 4 |
 | 96 | nitrogen | 4 |
 | 97 | team13 | 4 |
-| 98 | chaos | 3 |
-| 99 | blackout | 3 |
-| 100 | puppeteer | 3 |
-| 101 | termite | 3 |
-| 102 | ailock | 3 |
-| 103 | exfs team | 3 |
-| 104 | kodot | 3 |
+| 98 | kodot | 4 |
+| 99 | chaos | 3 |
+| 100 | blackout | 3 |
+| 101 | puppeteer | 3 |
+| 102 | termite | 3 |
+| 103 | ailock | 3 |
+| 104 | exfs team | 3 |
 | 105 | nullset | 3 |
 | 106 | redact | 2 |
 | 107 | beast | 2 |
@@ -129,38 +129,39 @@
 | 115 | rooklocker | 2 |
 | 116 | atlas | 2 |
 | 117 | cuckleaks | 2 |
-| 118 | dragonforce | 1 |
-| 119 | destello | 1 |
-| 120 | daixin | 1 |
-| 121 | crypto24 | 1 |
-| 122 | fulcrumsec | 1 |
-| 123 | secp0 | 1 |
-| 124 | eraleign (apt73) | 1 |
-| 125 | clop | 1 |
-| 126 | securotrop | 1 |
-| 127 | onslaught | 1 |
-| 128 | ivy glimmer | 1 |
-| 129 | abyss-data | 1 |
-| 130 | rx00rx | 1 |
-| 131 | samurai | 1 |
+| 118 | blackledger | 2 |
+| 119 | dragonforce | 1 |
+| 120 | destello | 1 |
+| 121 | daixin | 1 |
+| 122 | crypto24 | 1 |
+| 123 | fulcrumsec | 1 |
+| 124 | secp0 | 1 |
+| 125 | eraleign (apt73) | 1 |
+| 126 | clop | 1 |
+| 127 | securotrop | 1 |
+| 128 | onslaught | 1 |
+| 129 | ivy glimmer | 1 |
+| 130 | abyss-data | 1 |
+| 131 | rx00rx | 1 |
+| 132 | samurai | 1 |
 
 ## Victims by Status
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 3621 |
+| claimed | 3625 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 3621 |
+| Unknown | 3625 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 3621 |
+| Unknown | 3625 |
 
 ---
 

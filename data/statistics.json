@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-31T14:02:02.629266+00:00",
-  "total_unique_victims": 3621,
-  "total_recorded_claims": 3621,
-  "total_groups": 131,
+  "last_updated": "2026-12-31T20:55:57.269178+00:00",
+  "total_unique_victims": 3625,
+  "total_recorded_claims": 3625,
+  "total_groups": 132,
   "victims_by_group": {
     "n0n": 631,
     "the gentlemen": 322,
@@ -28,7 +28,7 @@
     "metaencryptor": 33,
     "pear": 32,
     "aoqin leaks": 32,
-    "whitearmor": 29,
+    "whitearmor": 30,
     "interlock": 28,
     "emperador": 28,
     "inception": 28,
@@ -101,13 +101,13 @@
     "kn0tt": 4,
     "nitrogen": 4,
     "team13": 4,
+    "kodot": 4,
     "chaos": 3,
     "blackout": 3,
     "puppeteer": 3,
     "termite": 3,
     "ailock": 3,
     "exfs team": 3,
-    "kodot": 3,
     "nullset": 3,
     "redact": 2,
     "beast": 2,
@@ -121,6 +121,7 @@
     "rooklocker": 2,
     "atlas": 2,
     "cuckleaks": 2,
+    "blackledger": 2,
     "dragonforce": 1,
     "destello": 1,
     "daixin": 1,
@@ -137,12 +138,12 @@
     "samurai": 1
   },
   "victims_by_status": {
-    "claimed": 3621
+    "claimed": 3625
   },
   "victims_by_country": {
-    "Unknown": 3621
+    "Unknown": 3625
   },
   "victims_by_sector": {
-    "Unknown": 3621
+    "Unknown": 3625
   }
 }
