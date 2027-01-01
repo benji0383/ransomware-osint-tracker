@@ -1,11 +1,11 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2027-01-01T01:50:17.197162+00:00
+**Last updated:** 2027-01-01T09:27:30.981725+00:00
 
 ## Overview
 
-- **Total unique victims:** 3648
-- **Total recorded claims:** 3648
+- **Total unique victims:** 3653
+- **Total recorded claims:** 3653
 - **Groups represented:** 133
 
 ## Victims by Ransomware Group
@@ -17,7 +17,7 @@
 | 3 | bavacai | 294 |
 | 4 | qilin | 201 |
 | 5 | 2027 dataleaks | 148 |
-| 6 | inc ransom | 113 |
+| 6 | inc ransom | 114 |
 | 7 | rhysida | 80 |
 | 8 | brain cipher | 70 |
 | 9 | vortex | 69 |
@@ -40,9 +40,9 @@
 | 26 | interlock | 28 |
 | 27 | emperador | 28 |
 | 28 | inception | 28 |
-| 29 | hyflock | 27 |
-| 30 | redwire | 27 |
-| 31 | wasp | 27 |
+| 29 | wasp | 28 |
+| 30 | hyflock | 27 |
+| 31 | redwire | 27 |
 | 32 | orova | 26 |
 | 33 | climax | 26 |
 | 34 | vexy | 25 |
@@ -64,30 +64,30 @@
 | 50 | curious worm | 16 |
 | 51 | global secret group | 15 |
 | 52 | falcon | 14 |
-| 53 | gorgona | 14 |
-| 54 | exodus | 14 |
-| 55 | payoutsking | 13 |
-| 56 | wallstreet | 13 |
-| 57 | everstake | 13 |
-| 58 | byod | 13 |
-| 59 | majinahanashi | 13 |
-| 60 | anubis | 13 |
+| 53 | anubis | 14 |
+| 54 | gorgona | 14 |
+| 55 | exodus | 14 |
+| 56 | payoutsking | 13 |
+| 57 | wallstreet | 13 |
+| 58 | everstake | 13 |
+| 59 | byod | 13 |
+| 60 | majinahanashi | 13 |
 | 61 | netrunner | 13 |
 | 62 | shard | 13 |
 | 63 | tempest | 12 |
 | 64 | krybit | 11 |
 | 65 | endzone | 11 |
-| 66 | takahashi | 11 |
-| 67 | lamashtu | 11 |
-| 68 | audit team | 10 |
-| 69 | black x | 10 |
-| 70 | gargona | 10 |
-| 71 | gunra | 10 |
-| 72 | red john | 10 |
-| 73 | deadlock | 9 |
-| 74 | bravox | 9 |
-| 75 | barracuda | 9 |
-| 76 | osiris2026 | 9 |
+| 66 | osiris2026 | 11 |
+| 67 | takahashi | 11 |
+| 68 | lamashtu | 11 |
+| 69 | audit team | 10 |
+| 70 | black x | 10 |
+| 71 | gargona | 10 |
+| 72 | gunra | 10 |
+| 73 | red john | 10 |
+| 74 | deadlock | 9 |
+| 75 | bravox | 9 |
+| 76 | barracuda | 9 |
 | 77 | kotik | 9 |
 | 78 | shiba | 8 |
 | 79 | spirals | 8 |
@@ -150,19 +150,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 3648 |
+| claimed | 3653 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 3648 |
+| Unknown | 3653 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 3648 |
+| Unknown | 3653 |
 
 ---
 

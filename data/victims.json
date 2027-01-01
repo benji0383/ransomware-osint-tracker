@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T01:50:17.180074+00:00",
+  "last_updated": "2027-01-01T09:27:30.966581+00:00",
   "victims": [
     {
       "id": "8d6f4cfe791d015a",
@@ -81961,6 +81961,136 @@
       "source_title": "",
       "notes": "",
       "added_at": "2027-01-01T01:50:17.179801+00:00"
+    },
+    {
+      "id": "7a446d622aa3ab01",
+      "group": "anubis",
+      "victim": "FPM Heat Treating",
+      "normalized_name": "fpm heat treating",
+      "date": "2027-01-01T06:20:36.065512Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2027-01-01T09:27:30.966200+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2027-01-01T09:27:30.966200+00:00"
+    },
+    {
+      "id": "5f1f9d47d4e64b72",
+      "group": "inc ransom",
+      "victim": "DFD Russell Medical",
+      "normalized_name": "dfd russell medical",
+      "date": "2027-01-01T08:14:58.125056Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2027-01-01T09:27:30.966229+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2027-01-01T09:27:30.966229+00:00"
+    },
+    {
+      "id": "5ac316c5fbd915f0",
+      "group": "wasp",
+      "victim": "API Healthcare (Symplr)",
+      "normalized_name": "api healthcare symplr",
+      "date": "2027-01-01T08:40:16.014078Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2027-01-01T09:27:30.966259+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2027-01-01T09:27:30.966259+00:00"
+    },
+    {
+      "id": "fd22b102917c3017",
+      "group": "osiris2026",
+      "victim": "Carrington Colleges Group",
+      "normalized_name": "carrington colleges group",
+      "date": "2027-01-01T08:58:54.206211Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2027-01-01T09:27:30.966288+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2027-01-01T09:27:30.966288+00:00"
+    },
+    {
+      "id": "72dacf82c92568a5",
+      "group": "osiris2026",
+      "victim": "Yingli Green Energy Spain, S.L.U",
+      "normalized_name": "yingli green energy spain slu",
+      "date": "2027-01-01T08:58:55.349154Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2027-01-01T09:27:30.966323+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2027-01-01T09:27:30.966323+00:00"
     }
   ]
 }
