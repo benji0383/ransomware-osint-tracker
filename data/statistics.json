@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-31T20:55:57.269178+00:00",
-  "total_unique_victims": 3625,
-  "total_recorded_claims": 3625,
-  "total_groups": 132,
+  "last_updated": "2027-01-01T01:50:17.197162+00:00",
+  "total_unique_victims": 3648,
+  "total_recorded_claims": 3648,
+  "total_groups": 133,
   "victims_by_group": {
     "n0n": 631,
     "the gentlemen": 322,
@@ -12,7 +12,7 @@
     "inc ransom": 113,
     "rhysida": 80,
     "brain cipher": 70,
-    "vortex": 68,
+    "vortex": 69,
     "booba team": 55,
     "leakeddata": 54,
     "play": 52,
@@ -26,19 +26,19 @@
     "alduin": 37,
     "aurora": 34,
     "metaencryptor": 33,
+    "whitearmor": 32,
     "pear": 32,
     "aoqin leaks": 32,
-    "whitearmor": 30,
     "interlock": 28,
     "emperador": 28,
     "inception": 28,
     "hyflock": 27,
     "redwire": 27,
+    "wasp": 27,
     "orova": 26,
     "climax": 26,
     "vexy": 25,
     "memory hole": 25,
-    "wasp": 25,
     "payload": 24,
     "genesis": 23,
     "dark project": 23,
@@ -50,10 +50,11 @@
     "scarlettgroup": 18,
     "sanguis": 18,
     "silentvault": 17,
+    "bluewhale": 17,
     "nightspire": 16,
+    "iah647": 16,
     "curious worm": 16,
     "global secret group": 15,
-    "iah647": 15,
     "falcon": 14,
     "gorgona": 14,
     "exodus": 14,
@@ -138,12 +139,12 @@
     "samurai": 1
   },
   "victims_by_status": {
-    "claimed": 3625
+    "claimed": 3648
   },
   "victims_by_country": {
-    "Unknown": 3625
+    "Unknown": 3648
   },
   "victims_by_sector": {
-    "Unknown": 3625
+    "Unknown": 3648
   }
 }
