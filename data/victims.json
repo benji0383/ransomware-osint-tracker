@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-02T03:10:37.381021+00:00",
+  "last_updated": "2027-01-02T10:27:47.609630+00:00",
   "victims": [
     {
       "id": "8d6f4cfe791d015a",
@@ -83079,6 +83079,110 @@
       "source_title": "",
       "notes": "",
       "added_at": "2027-01-02T03:10:37.380790+00:00"
+    },
+    {
+      "id": "3102bcc8044cbf4a",
+      "group": "cuckleaks",
+      "victim": "GreenFi",
+      "normalized_name": "greenfi",
+      "date": "2027-01-02T03:17:57.429110Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2027-01-02T10:27:47.609313+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2027-01-02T10:27:47.609313+00:00"
+    },
+    {
+      "id": "3a4fa7b47025414e",
+      "group": "whitearmor",
+      "victim": "Clayton Homes",
+      "normalized_name": "clayton homes",
+      "date": "2027-01-02T03:18:25.213353Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2027-01-02T10:27:47.609346+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2027-01-02T10:27:47.609346+00:00"
+    },
+    {
+      "id": "7836914579f5551f",
+      "group": "h4x0r laab",
+      "victim": "MarineMax.com & Boatyard.com | PII exposure",
+      "normalized_name": "marinemaxcom boatyardcom pii exposure",
+      "date": "2027-01-02T08:17:20.137610Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2027-01-02T10:27:47.609376+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2027-01-02T10:27:47.609376+00:00"
+    },
+    {
+      "id": "b963016f8a16f607",
+      "group": "redpipe",
+      "victim": "ne***al",
+      "normalized_name": "neal",
+      "date": "2027-01-02T10:17:23.043499Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2027-01-02T10:27:47.609403+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2027-01-02T10:27:47.609403+00:00"
     }
   ]
 }
