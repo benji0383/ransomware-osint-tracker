@@ -1,11 +1,11 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2027-01-02T10:27:47.624282+00:00
+**Last updated:** 2027-01-02T17:01:42.273454+00:00
 
 ## Overview
 
-- **Total unique victims:** 3695
-- **Total recorded claims:** 3695
+- **Total unique victims:** 3696
+- **Total recorded claims:** 3696
 - **Groups represented:** 134
 
 ## Victims by Ransomware Group
@@ -87,12 +87,12 @@
 | 73 | gargona | 10 |
 | 74 | gunra | 10 |
 | 75 | red john | 10 |
-| 76 | deadlock | 9 |
-| 77 | bravox | 9 |
-| 78 | handsome boy hacking club | 9 |
-| 79 | barracuda | 9 |
-| 80 | kotik | 9 |
-| 81 | shiba | 8 |
+| 76 | shiba | 9 |
+| 77 | deadlock | 9 |
+| 78 | bravox | 9 |
+| 79 | handsome boy hacking club | 9 |
+| 80 | barracuda | 9 |
+| 81 | kotik | 9 |
 | 82 | spirals | 8 |
 | 83 | mimori | 8 |
 | 84 | direwolf | 7 |
@@ -151,19 +151,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 3695 |
+| claimed | 3696 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 3695 |
+| Unknown | 3696 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 3695 |
+| Unknown | 3696 |
 
 ---
 

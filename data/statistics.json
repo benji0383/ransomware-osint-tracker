@@ -1,7 +1,7 @@
 {
-  "last_updated": "2027-01-02T10:27:47.624282+00:00",
-  "total_unique_victims": 3695,
-  "total_recorded_claims": 3695,
+  "last_updated": "2027-01-02T17:01:42.273454+00:00",
+  "total_unique_victims": 3696,
+  "total_recorded_claims": 3696,
   "total_groups": 134,
   "victims_by_group": {
     "n0n": 631,
@@ -79,12 +79,12 @@
     "gargona": 10,
     "gunra": 10,
     "red john": 10,
+    "shiba": 9,
     "deadlock": 9,
     "bravox": 9,
     "handsome boy hacking club": 9,
     "barracuda": 9,
     "kotik": 9,
-    "shiba": 8,
     "spirals": 8,
     "mimori": 8,
     "direwolf": 7,
@@ -140,12 +140,12 @@
     "samurai": 1
   },
   "victims_by_status": {
-    "claimed": 3695
+    "claimed": 3696
   },
   "victims_by_country": {
-    "Unknown": 3695
+    "Unknown": 3696
   },
   "victims_by_sector": {
-    "Unknown": 3695
+    "Unknown": 3696
   }
 }

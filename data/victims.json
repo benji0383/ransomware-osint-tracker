@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-02T10:27:47.609630+00:00",
+  "last_updated": "2027-01-02T17:01:42.256828+00:00",
   "victims": [
     {
       "id": "8d6f4cfe791d015a",
@@ -83183,6 +83183,32 @@
       "source_title": "",
       "notes": "",
       "added_at": "2027-01-02T10:27:47.609403+00:00"
+    },
+    {
+      "id": "250d623140f31480",
+      "group": "shiba",
+      "victim": "The Evaluation Company",
+      "normalized_name": "the evaluation",
+      "date": "2027-01-02T16:21:33.805117Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2027-01-02T17:01:42.256532+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2027-01-02T17:01:42.256532+00:00"
     }
   ]
 }
